@@ -1859,7 +1859,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-freshrss
-      release: v1.30.4-0020
+      release: v1.31.0-0001
       access: private
     metadata:
       maintainer: FreshRSS
@@ -1911,6 +1911,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgFreshRSS/01-feed-reader-upstream.png
       changelog:
         releases:
+          1.31.0-0001:
+            en:
+              - "Update to FreshRSS 1.31.0 with security fixes and custom sorting for saved searches"
+            zh-TW:
+              - "更新至 FreshRSS 1.31.0，包含安全性修正與自訂已儲存搜尋的排序"
+            zh-CN:
+              - "更新至 FreshRSS 1.31.0，包含安全修复和自定义已保存搜索的排序"
+            ja:
+              - "FreshRSS 1.31.0 に更新し、セキュリティを修正して保存済み検索の並べ替えをカスタマイズ可能に"
+            ko:
+              - "FreshRSS 1.31.0으로 업데이트해 보안 문제를 수정하고 저장된 검색의 정렬을 사용자 지정할 수 있도록 개선"
+            de:
+              - "Auf FreshRSS 1.31.0 mit Sicherheitskorrekturen und benutzerdefinierter Sortierung für gespeicherte Suchen aktualisieren"
+            fr:
+              - "Passage à FreshRSS 1.31.0 avec des correctifs de sécurité et un tri personnalisé des recherches enregistrées"
+            es:
+              - "Actualización a FreshRSS 1.31.0 con correcciones de seguridad y ordenación personalizada de búsquedas guardadas"
+            it:
+              - "Aggiornamento a FreshRSS 1.31.0 con correzioni di sicurezza e ordinamento personalizzato per le ricerche salvate"
           1.30.4-0020:
             en:
               - "Improve installation reliability in Package Center"
@@ -1999,7 +2018,7 @@ packages:
         it: Leggi e organizza i feed RSS e Atom in un unico posto
     pins:
       - package: SynoPkgFreshRSS
-        version: 1.30.4-0020
+        version: 1.31.0-0001
         arch:
           - apollolake
           - avoton
@@ -2028,9 +2047,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 27ed111be40edd3185340f2dab166b1ae43ffcc482f7e38df44508c8cbeaf948
-        md5: a83a7fe8fbaaeb6318bee8aca3a58e3f
-        size: 42681856
+        sha256: 7d755809b9afcd4b36dfd71a52ee4db97be9ecba08d21bf2c18064939730760b
+        md5: e8ef2151c45630af94eaf6e7281ee88d
+        size: 42683392
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -2047,8 +2066,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-12T09:41:07Z
-          source_ref: e9635326b4303675c6b97f9606a3edc61d6d82d3
+          reviewed_at: 2026-12-03T03:37:55Z
+          source_ref: 6a7176043863c5028b732c21d4e571b529abc839
           source_repo: synopackageland/syno-pkg-land-freshrss
   - listed: true
     recommended: false
