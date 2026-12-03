@@ -2059,7 +2059,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-audiobookshelf
-      release: v2.38.0-0001
+      release: v2.38.0-0002
       access: private
     metadata:
       maintainer: advplyr
@@ -2069,7 +2069,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://github.com/synopackageland/syno-pkg-land-audiobookshelf
-      source_url: https://github.com/synopackageland/syno-pkg-land-audiobookshelf/tree/v2.38.0-0001
+      source_url: https://github.com/synopackageland/syno-pkg-land-audiobookshelf/tree/v2.38.0-0002
       issues_url: https://github.com/synopackageland/syno-pkg-land-audiobookshelf/issues
       license: GPL-3.0; dependencies retain their own licenses
       internet: required
@@ -2137,6 +2137,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgAudiobookshelf/02-library-player-upstream.png
       changelog:
         releases:
+          2.38.0-0002:
+            en:
+              - "Fix the empty shared-folder list in the install wizard on DSM 7.2.1"
+            zh-TW:
+              - "修正 DSM 7.2.1 安裝精靈的共用資料夾清單空白問題"
+            zh-CN:
+              - "修复 DSM 7.2.1 安装向导中的共享文件夹列表空白问题"
+            ja:
+              - "DSM 7.2.1 のインストールウィザードで共有フォルダーの一覧が空になる問題を修正"
+            ko:
+              - "DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제 수정"
+            de:
+              - "Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben"
+            fr:
+              - "Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1"
+            es:
+              - "Corregir la lista vacía de carpetas compartidas en el asistente de instalación de DSM 7.2.1"
+            it:
+              - "Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1"
           2.38.0-0001:
             en:
               - "Update to Audiobookshelf 2.38.0 with library scan and access control fixes"
@@ -2234,7 +2253,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgAudiobookshelf
-        version: 2.38.0-0001
+        version: 2.38.0-0002
         arch:
           - apollolake
           - avoton
@@ -2263,9 +2282,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 1ec19dce5bcde67af912d020d03fca16a5a9f09b36ba3c5b22a8402197c2992e
-        md5: 191ea71de3ac24ffc9656ac0d61ec13e
-        size: 38566400
+        sha256: 4b69fbbe9638565a71acd7e8ab37df5f6f2ced1a9a6c893e0b2bf4975eff737f
+        md5: 95a6fd2b926b3599058507e23c8da342
+        size: 38618624
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -2283,8 +2302,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T03:19:46Z
-          source_ref: 9e056c672796fa0533cdf2175ae778355c9eb2ba
+          reviewed_at: 2026-12-03T03:16:56Z
+          source_ref: 3f47de37622182dedf0fa2be943a676826e13ebd
           source_repo: synopackageland/syno-pkg-land-audiobookshelf
   - listed: true
     recommended: false
