@@ -3303,7 +3303,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-navidrome
-      release: v0.64.2-0022
+      release: v0.65.0-0001
       access: public
     metadata:
       maintainer: Navidrome
@@ -3381,6 +3381,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgNavidrome/02-album-player-upstream.jpg
       changelog:
         releases:
+          0.65.0-0001:
+            en:
+              - "Fix the blank shared-folder list in the DSM 7.2.1 install wizard and update to Navidrome 0.65.0 with Subsonic API keys, playback improvements and security fixes"
+            zh-TW:
+              - "修正 DSM 7.2.1 安裝精靈的共用資料夾清單空白問題，並更新至 Navidrome 0.65.0，新增 Subsonic API 金鑰、改善播放並修正安全性問題"
+            zh-CN:
+              - "修复 DSM 7.2.1 安装向导的共享文件夹列表为空的问题，并更新至 Navidrome 0.65.0，新增 Subsonic API 密钥、改善播放并修复安全问题"
+            ja:
+              - "DSM 7.2.1 のインストールウィザードで共有フォルダー一覧が空になる問題を修正し、Subsonic API キーの追加、再生の改善、セキュリティ修正を含む Navidrome 0.65.0 に更新"
+            ko:
+              - "DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제를 수정하고 Subsonic API 키, 재생 개선 및 보안 수정이 포함된 Navidrome 0.65.0으로 업데이트"
+            de:
+              - "Die leere Liste freigegebener Ordner im Installationsassistenten von DSM 7.2.1 korrigieren und auf Navidrome 0.65.0 mit Subsonic-API-Schlüsseln, verbesserter Wiedergabe und Sicherheitskorrekturen aktualisieren"
+            fr:
+              - "Corriger la liste vide des dossiers partagés dans l’assistant d’installation de DSM 7.2.1 et passer à Navidrome 0.65.0, qui ajoute les clés API Subsonic, améliore la lecture et corrige des problèmes de sécurité"
+            es:
+              - "Corregir la lista vacía de carpetas compartidas en el asistente de instalación de DSM 7.2.1 y actualizar a Navidrome 0.65.0, con claves de API de Subsonic, mejoras de reproducción y correcciones de seguridad"
+            it:
+              - "Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione di DSM 7.2.1 e aggiornare a Navidrome 0.65.0, con chiavi API Subsonic, miglioramenti alla riproduzione e correzioni di sicurezza"
           0.64.2-0022:
             en:
               - "Improve installation reliability in Package Center"
@@ -3459,7 +3478,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgNavidrome
-        version: 0.64.2-0022
+        version: 0.65.0-0001
         arch:
           - apollolake
           - avoton
@@ -3488,9 +3507,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: cdc5e02a499fc3aabc56221c99a4a20ddf145e97c1f7b3e01a04d9cf02297dc5
-        md5: a1f1cda4ae7763e676ebb60b65d46533
-        size: 50059264
+        sha256: eb3f2bd2b28faf91558d87241e7b6937a4dfe6e16fbe2e0ef1d13959abba9b73
+        md5: 60902c3aa1f34b3add77ba1f31fd68f7
+        size: 50383360
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -3508,8 +3527,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-12T10:01:50Z
-          source_ref: 8529958431cd2e78731a570f04bfa112a5ed97f7
+          reviewed_at: 2026-12-03T05:27:29Z
+          source_ref: 275556f4c8186cc598c87a23191f65ded35c49c7
           source_repo: synopackageland/syno-pkg-land-navidrome
 
   - listed: true
