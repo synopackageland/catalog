@@ -2314,7 +2314,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-jellyfin
-      release: v12.4-0012
+      release: v12.4-0013
       access: private
     metadata:
       maintainer: Jellyfin
@@ -2393,6 +2393,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgJellyfin/03-movie-details-upstream.jpg
       changelog:
         releases:
+          12.4-0013:
+            en:
+              - "Fix the blank shared-folder list in the install wizard on DSM 7.2.1"
+            zh-TW:
+              - "修正 DSM 7.2.1 安裝精靈的共用資料夾清單空白問題"
+            zh-CN:
+              - "修复 DSM 7.2.1 安装向导中的共享文件夹列表为空的问题"
+            ja:
+              - "DSM 7.2.1 のインストールウィザードで共有フォルダー一覧が空になる問題を修正"
+            ko:
+              - "DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제 수정"
+            de:
+              - "Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben"
+            fr:
+              - "Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1"
+            es:
+              - "Corregir la lista vacía de carpetas compartidas en el asistente de instalación en DSM 7.2.1"
+            it:
+              - "Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1"
           12.4-0012:
             en:
               - "Improve installation reliability in Package Center"
@@ -2473,7 +2492,7 @@ packages:
                 richiesto
     pins:
       - package: SynoPkgJellyfin
-        version: 12.4-0012
+        version: 12.4-0013
         arch:
           - apollolake
           - avoton
@@ -2502,9 +2521,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: e764b1d33eca6a14eb13a34097ca0c758e0c963cd9e8265d3cb0755ee6eb07e5
-        md5: 7bc09ff0c8c5fc3b300c730708a088a2
-        size: 41831424
+        sha256: b2006b21784dcc18c4e8d94ec8ad7bb4ac18811726c5172920296a716d1ec713
+        md5: 3f631a1fa0b2632f5455e3f12e3fd1f6
+        size: 41886208
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -2522,8 +2541,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-12T09:41:51Z
-          source_ref: 3cb2842a1a96027742c8adc8218cc35f5e2e2370
+          reviewed_at: 2026-12-03T03:24:58Z
+          source_ref: aef4b102afa4ae9592a13ac85c08e04d39a78dd5
           source_repo: synopackageland/syno-pkg-land-jellyfin
 
   - listed: true
