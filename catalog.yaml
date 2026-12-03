@@ -4133,7 +4133,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-ovis
-      release: v0.5.4-0001
+      release: v0.5.13-0001
       access: public
     info:
       displayname: Ovis
@@ -4147,7 +4147,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://ovis.sh/
-      source_url: https://github.com/synopackageland/syno-pkg-land-ovis/tree/v0.5.4-0001
+      source_url: https://github.com/synopackageland/syno-pkg-land-ovis/tree/v0.5.13-0001
       issues_url: https://github.com/synopackageland/syno-pkg-land-ovis/issues
       license: MIT
       upstream:
@@ -4263,6 +4263,25 @@ packages:
           possono essere attivate nelle impostazioni"
       changelog:
         releases:
+          0.5.13-0001:
+            en:
+              - "Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls"
+            zh-TW:
+              - "修正 DSM 7.2.2 之前版本的安裝精靈無法選擇共用資料夾的問題，並更新至 Ovis 0.5.13，改善聊天與終端機操作"
+            zh-CN:
+              - "修复 DSM 7.2.2 之前版本的安装向导无法选择共享文件夹的问题，并更新至 Ovis 0.5.13，改进聊天和终端操作"
+            ja:
+              - "DSM 7.2.2 より前のインストールウィザードで共有フォルダーを選べない問題を修正し、チャットとターミナルの操作が改善された Ovis 0.5.13 に更新"
+            ko:
+              - "DSM 7.2.2 이전 버전의 설치 마법사에서 공유 폴더를 선택할 수 없는 문제를 수정하고 채팅 및 터미널 조작이 개선된 Ovis 0.5.13으로 업데이트"
+            de:
+              - "Behebt die Auswahl freigegebener Ordner im Installationsassistenten vor DSM 7.2.2 und aktualisiert auf Ovis 0.5.13 mit verbesserter Chat- und Terminalbedienung"
+            fr:
+              - "Corrige la sélection des dossiers partagés dans l’assistant d’installation avant DSM 7.2.2 et met à jour Ovis vers la version 0.5.13, avec des commandes de chat et de terminal améliorées"
+            es:
+              - "Corrige la selección de carpetas compartidas en el asistente de instalación anterior a DSM 7.2.2 y actualiza Ovis a la versión 0.5.13 con mejoras en los controles del chat y del terminal"
+            it:
+              - "Corregge la selezione delle cartelle condivise nella procedura guidata di installazione prima di DSM 7.2.2 e aggiorna Ovis alla versione 0.5.13 con controlli della chat e del terminale migliorati"
           0.5.4-0001:
             de:
               - "Update auf Upstream-Ovis 0.5.4: Agenten-Posteingang, erklärte Einstellungen und ein kompilierter Server für Remote-PCs"
@@ -4489,7 +4508,7 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/Ovis/03-phone-welcome.png
     pins:
       - package: Ovis
-        version: 0.5.4-0001
+        version: 0.5.13-0001
         arch:
           - apollolake
           - avoton
@@ -4518,30 +4537,30 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 244a442d84fb91a12c69e60fd1a304f7194dd38b7b1b08213b5030f40cb5c8ba
-        md5: 18a01b5d59bbb7ff1bac02d347ad48a6
-        size: 31228416
+        sha256: eae14ce209e6972a20f7fa6545ba08af4b0719c1bd40e0e5903086f5300b97a2
+        md5: 0a80b081434eee9cac83947a6741439c
+        size: 31463936
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T05:39:49Z
-          source_ref: 70f45797809f39ce72afe227a3192397fe21d297
+          reviewed_at: 2026-12-03T05:52:48Z
+          source_ref: 58308c092cf197bb2652075a8ee1dae98b06b560
           source_repo: synopackageland/syno-pkg-land-ovis
       - package: Ovis
-        version: 0.5.4-0001
+        version: 0.5.13-0001
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: e6b44d2de17e4c36ff221754cc970cf0984d00b3aaf3e4a4e5a42d5a4c8a5c8a
-        md5: 5591651760c6d17b5bd4cb9de06baa80
-        size: 28490240
+        sha256: 0a9ebdf28cf2fb8a3448d7f9d50d37bbdf69da977be5d5d292fa04f00d049c6b
+        md5: a321fb5013d84ebf6031ef15174cb2a9
+        size: 28718592
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T05:39:49Z
-          source_ref: 70f45797809f39ce72afe227a3192397fe21d297
+          reviewed_at: 2026-12-03T05:52:48Z
+          source_ref: 58308c092cf197bb2652075a8ee1dae98b06b560
           source_repo: synopackageland/syno-pkg-land-ovis
 
 
