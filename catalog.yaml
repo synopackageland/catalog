@@ -3502,7 +3502,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-home-assistant
-      release: v2026.11.2-0001
+      release: v2026.12.0-0001
       access: public
     metadata:
       maintainer: Home Assistant
@@ -3512,7 +3512,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://github.com/synopackageland/syno-pkg-land-home-assistant
-      source_url: https://github.com/synopackageland/syno-pkg-land-home-assistant/tree/v2026.11.2-0001
+      source_url: https://github.com/synopackageland/syno-pkg-land-home-assistant/tree/v2026.12.0-0001
       issues_url: https://github.com/synopackageland/syno-pkg-land-home-assistant/issues
       license: Apache-2.0; hass-oidc-auth and packaging MIT; dependencies retain their respective licenses
       internet: required
@@ -3577,6 +3577,25 @@ packages:
           disinstallazione; richiede l'accesso come amministratore DSM e Container Manager
       changelog:
         releases:
+          2026.12.0-0001:
+            en:
+              - "Update Home Assistant to 2026.12.0 with redesigned cover controls, an improved Energy dashboard and 15 new integrations"
+            zh-TW:
+              - "Home Assistant 更新至 2026.12.0，重新設計窗簾與車庫門控制介面、改善能源儀表板並新增 15 個整合"
+            zh-CN:
+              - "Home Assistant 更新至 2026.12.0，重新设计窗帘与车库门控制界面、改进能源仪表板并新增 15 个集成"
+            ja:
+              - "Home Assistant を 2026.12.0 に更新し、カバー操作画面を刷新、エネルギーダッシュボードを改善し、15 件の統合を追加"
+            ko:
+              - "Home Assistant 2026.12.0으로 업데이트해 커버 제어 화면을 개편하고 에너지 대시보드를 개선하며 새 통합 15개를 추가"
+            de:
+              - "Home Assistant auf 2026.12.0 aktualisieren mit überarbeiteter Steuerung für Rollläden, einem verbesserten Energie-Dashboard und 15 neuen Integrationen"
+            fr:
+              - "Mettre à jour Home Assistant vers 2026.12.0 avec des commandes de volets repensées, un tableau de bord Énergie amélioré et 15 nouvelles intégrations"
+            es:
+              - "Actualizar Home Assistant a 2026.12.0 con controles de persianas rediseñados, un panel de energía mejorado y 15 integraciones nuevas"
+            it:
+              - "Aggiornare Home Assistant alla versione 2026.12.0 con comandi delle tapparelle riprogettati, una dashboard Energia migliorata e 15 nuove integrazioni"
           2026.11.2-0001:
             de:
               - "Home Assistant auf 2026.11.2 aktualisieren mit 38 neuen Integrationen und Gerätekorrekturen"
@@ -3674,7 +3693,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgHomeAssistant
-        version: 2026.11.2-0001
+        version: 2026.12.0-0001
         arch:
           - apollolake
           - avoton
@@ -3703,9 +3722,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 60ea48f7dd91372496b2a8b5439de6391d04ecd9952482c45481b8e034d897c0
-        md5: 8d848304e3371c6e4bde07269c6845dd
-        size: 29795328
+        sha256: b1f07e81dec1dcf489520aaf38287ccd9f0b2c7c34415d5aff2d066cafd94b7f
+        md5: 7bf3c8252b7884ce0a7b8ed584c2dab3
+        size: 30000640
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -3722,8 +3741,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T05:38:31Z
-          source_ref: 3bcb71bae9b4ae596c773f81116a41c57559bb3e
+          reviewed_at: 2026-12-03T04:18:41Z
+          source_ref: 408e63b96e5254a14cd8dbc2e7e517ea86dd510d
           source_repo: synopackageland/syno-pkg-land-home-assistant
 
   - publisher: synopackageland
