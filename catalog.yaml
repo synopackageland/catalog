@@ -1667,7 +1667,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-openlist
-      release: v4.2.9-0011
+      release: v4.2.10-0001
       access: private
     metadata:
       maintainer: OpenList Team
@@ -1740,6 +1740,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgOpenList/02-storages-0018.png
       changelog:
         releases:
+          4.2.10-0001:
+            en:
+              - "Fix shared-folder selection during installation on older DSM versions and update OpenList with SharePoint library mounts and improved media scanning"
+            zh-TW:
+              - "修正舊版 DSM 安裝時無法選擇共用資料夾的問題，並更新 OpenList 以支援掛載 SharePoint 文件庫及改善媒體掃描"
+            zh-CN:
+              - "修复旧版 DSM 安装时无法选择共享文件夹的问题，并更新 OpenList 以支持挂载 SharePoint 文档库及改进媒体扫描"
+            ja:
+              - "旧バージョンの DSM でインストール時に共有フォルダを選択できない問題を修正し、SharePoint ライブラリのマウントとメディアスキャンの改善を含む OpenList に更新"
+            ko:
+              - "이전 DSM 버전에서 설치 중 공유 폴더를 선택할 수 없는 문제를 수정하고 SharePoint 라이브러리 마운트와 개선된 미디어 스캔을 지원하는 OpenList로 업데이트"
+            de:
+              - "Auswahl freigegebener Ordner bei der Installation unter älteren DSM-Versionen korrigieren und OpenList mit Einbindung von SharePoint-Bibliotheken und verbessertem Medienscan aktualisieren"
+            fr:
+              - "Corriger la sélection des dossiers partagés à l’installation sur les anciennes versions de DSM et mettre à jour OpenList avec le montage des bibliothèques SharePoint et une analyse multimédia améliorée"
+            es:
+              - "Corregir la selección de carpetas compartidas durante la instalación en versiones anteriores de DSM y actualizar OpenList con el montaje de bibliotecas de SharePoint y un análisis multimedia mejorado"
+            it:
+              - "Correggere la selezione delle cartelle condivise durante l’installazione sulle versioni precedenti di DSM e aggiornare OpenList con il montaggio delle raccolte SharePoint e una scansione multimediale migliorata"
           4.2.9-0011:
             en:
               - "Improve installation reliability in Package Center"
@@ -1799,7 +1818,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgOpenList
-        version: 4.2.9-0011
+        version: 4.2.10-0001
         arch:
           - apollolake
           - avoton
@@ -1828,9 +1847,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: e7676d18ea05649ee62917e15cf5c258b698197e8c43705b10dbfa96bc193e5b
-        md5: 76c08e5cee438a3a7a262af2279ffd77
-        size: 94632448
+        sha256: fbc9d367886dc668dd399d72fd98d232e00fff0220aed2478ffdc1bbc29fbf7c
+        md5: ed25d8f9f12eaa2b6b897ac59e04eb8c
+        size: 101328384
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1847,8 +1866,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-12T09:40:47Z
-          source_ref: 266a915e7c64be56cf3f42c22a15143f3d2e6f52
+          reviewed_at: 2026-12-03T05:27:01Z
+          source_ref: 697bcc20f775b15ecad1e7774a78f6546c3bd10e
           source_repo: synopackageland/syno-pkg-land-openlist
   - listed: true
     recommended: false
