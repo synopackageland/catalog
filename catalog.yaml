@@ -1667,7 +1667,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-openlist
-      release: v4.2.10-0001
+      release: v4.2.10-0002
       access: private
     metadata:
       maintainer: OpenList Team
@@ -1740,6 +1740,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgOpenList/02-storages-0018.png
       changelog:
         releases:
+          4.2.10-0002:
+            en:
+              - "Fix an empty shared-folder list when installing or updating OpenList on DSM versions earlier than 7.2.2"
+            zh-TW:
+              - "修正在 DSM 7.2.2 之前的版本上安裝或更新 OpenList 時，共用資料夾清單顯示空白的問題"
+            zh-CN:
+              - "修复在低于 DSM 7.2.2 的版本上安装或更新 OpenList 时，共享文件夹列表为空的问题"
+            ja:
+              - "DSM 7.2.2 より前のバージョンで OpenList をインストールまたは更新する際に共有フォルダの一覧が空になる問題を修正"
+            ko:
+              - "DSM 7.2.2 이전 버전에서 OpenList를 설치하거나 업데이트할 때 공유 폴더 목록이 비어 있는 문제 수정"
+            de:
+              - "Leere Liste freigegebener Ordner bei der Installation oder Aktualisierung von OpenList unter DSM-Versionen vor 7.2.2 korrigieren"
+            fr:
+              - "Corriger l’affichage d’une liste vide de dossiers partagés lors de l’installation ou de la mise à jour d’OpenList sur les versions de DSM antérieures à 7.2.2"
+            es:
+              - "Corregir la lista vacía de carpetas compartidas al instalar o actualizar OpenList en versiones de DSM anteriores a la 7.2.2"
+            it:
+              - "Correggere l’elenco vuoto delle cartelle condivise durante l’installazione o l’aggiornamento di OpenList nelle versioni di DSM precedenti alla 7.2.2"
           4.2.10-0001:
             en:
               - "Fix shared-folder selection during installation on older DSM versions and update OpenList with SharePoint library mounts and improved media scanning"
@@ -1818,7 +1837,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgOpenList
-        version: 4.2.10-0001
+        version: 4.2.10-0002
         arch:
           - apollolake
           - avoton
@@ -1847,9 +1866,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: fbc9d367886dc668dd399d72fd98d232e00fff0220aed2478ffdc1bbc29fbf7c
-        md5: ed25d8f9f12eaa2b6b897ac59e04eb8c
-        size: 101328384
+        sha256: b2eb1f647da227802251a44bd636145885affa1b85c028d2356a819188997d8b
+        md5: be60daffdf5a546f19126ef34f5cb920
+        size: 101343744
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1866,8 +1885,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T05:27:01Z
-          source_ref: 697bcc20f775b15ecad1e7774a78f6546c3bd10e
+          reviewed_at: 2026-12-04T00:55:49Z
+          source_ref: 5558583b4dc47d85903ca3ae7b895eaae6e890f1
           source_repo: synopackageland/syno-pkg-land-openlist
   - listed: true
     recommended: false
