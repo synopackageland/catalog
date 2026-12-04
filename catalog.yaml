@@ -937,7 +937,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-download-hub
-      release: v0.2.2-0116
+      release: v0.2.2-0117
       access: public
     metadata:
       guides:
@@ -1035,6 +1035,25 @@ packages:
           aggiornamenti del motore. Basato su Gopeed; richiede l'accesso a DSM
       changelog:
         releases:
+          0.2.2-0117:
+            en:
+              - "Fix the shared folder list in the installation wizard on DSM versions before 7.2.2"
+            zh-TW:
+              - "修正 DSM 7.2.2 以前版本的安裝精靈中共用資料夾清單無法載入的問題"
+            zh-CN:
+              - "修复 DSM 7.2.2 之前版本的安装向导中共享文件夹列表无法加载的问题"
+            ja:
+              - "DSM 7.2.2 より前のバージョンで、インストールウィザードの共有フォルダ一覧が読み込まれない問題を修正"
+            ko:
+              - "DSM 7.2.2 이전 버전에서 설치 마법사의 공유 폴더 목록을 불러오지 못하는 문제 수정"
+            de:
+              - "Behebt einen Fehler beim Laden der Liste freigegebener Ordner im Installationsassistenten unter DSM vor 7.2.2"
+            fr:
+              - "Corrige le chargement de la liste des dossiers partagés dans l’assistant d’installation sur les versions de DSM antérieures à 7.2.2"
+            es:
+              - "Corrige un problema al cargar la lista de carpetas compartidas en el asistente de instalación en versiones de DSM anteriores a la 7.2.2"
+            it:
+              - "Corregge un problema di caricamento dell’elenco delle cartelle condivise nella procedura guidata di installazione nelle versioni di DSM precedenti alla 7.2.2"
           0.2.2-0116:
             de:
               - "Auf die neueste Version des UI-Kits und SDKs aktualisiert; keine Änderungen an den Funktionen"
@@ -1177,25 +1196,6 @@ packages:
             - Se abre en el idioma de visualización de DSM en lugar del idioma del navegador
             it:
             - Si apre nella lingua di visualizzazione di DSM invece che in quella del browser
-          0.2.2-0109:
-            en:
-              - "The interface loads slightly faster"
-            zh-TW:
-              - "介面載入稍快"
-            zh-CN:
-              - "界面加载稍快"
-            ja:
-              - "画面の読み込みが少し速く"
-            ko:
-              - "화면 로딩이 조금 빨라짐"
-            de:
-              - "Die Oberfläche lädt etwas schneller"
-            fr:
-              - "L’interface se charge un peu plus vite"
-            es:
-              - "La interfaz carga un poco más rápido"
-            it:
-              - "L’interfaccia si carica un po’ più velocemente"
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgGopeed/01-downloads-0113-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgGopeed/02-new-download-0113-en.png
@@ -1208,15 +1208,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgGopeed/03-phone-settings-0113-en.png
     pins:
       - package: SynoPkgGopeed
-        version: 0.2.2-0116
+        version: 0.2.2-0117
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 40bc2d825050bf0170bc92667daea3987574de881458eeb30e3f2d9b4f35f8e9
-        md5: 42bf00f5af35b450ab6f96757bf3b04a
-        size: 68624896
+        sha256: 3f0d7434c1f018d3a28968bd1ac18e4d5ddcfbd4e797bff9f493e13ff71bf66f
+        md5: 3db7ee0d5b41a29fac9764b97c93b9bc
+        size: 68660736
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1234,11 +1234,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T09:20:16Z
-          source_ref: 449380fcd82ac1a589234b0d91fc29032f4990d7
+          reviewed_at: 2026-12-04T01:05:43Z
+          source_ref: 473a72589a91b96e895eb5b001e3b0697b611802
           source_repo: synopackageland/syno-pkg-land-download-hub
       - package: SynoPkgGopeed
-        version: 0.2.2-0116
+        version: 0.2.2-0117
         arch:
           - apollolake
           - avoton
@@ -1267,9 +1267,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: bab36374a8ddfa6be7376e72ab496351cfb0bb2e5bb596332ed3d4601265c60b
-        md5: b5a9e55d6db3e7cdcb4145769877b4ae
-        size: 72314368
+        sha256: bce0945e3bb203d93560b6b5b780aed5ddd09cfdae80ad57c7ab05d84d5a4f21
+        md5: b25ce1faef654cca9e86f23c755accf0
+        size: 72349696
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1287,8 +1287,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T09:20:16Z
-          source_ref: 449380fcd82ac1a589234b0d91fc29032f4990d7
+          reviewed_at: 2026-12-04T01:05:43Z
+          source_ref: 473a72589a91b96e895eb5b001e3b0697b611802
           source_repo: synopackageland/syno-pkg-land-download-hub
   - recommended: true
     category: network
