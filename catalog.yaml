@@ -2857,7 +2857,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-paperless-ngx
-      release: v3.5.1-0001
+      release: v3.5.1-0002
       access: public
     metadata:
       maintainer: Paperless-ngx
@@ -2867,7 +2867,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://github.com/synopackageland/syno-pkg-land-paperless-ngx
-      source_url: https://github.com/synopackageland/syno-pkg-land-paperless-ngx/tree/v3.5.1-0001
+      source_url: https://github.com/synopackageland/syno-pkg-land-paperless-ngx/tree/v3.5.1-0002
       issues_url: https://github.com/synopackageland/syno-pkg-land-paperless-ngx/issues
       license: GPL-3.0-only; dependencies retain their respective licenses
       internet: required
@@ -2939,6 +2939,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgPaperlessNgx/02-workflow-upstream.png
       changelog:
         releases:
+          3.5.1-0002:
+            en:
+              - "Fix the shared-folder list failing to load in the installation and upgrade wizards on DSM versions earlier than 7.2.2"
+            zh-TW:
+              - "修正 DSM 7.2.2 之前版本的安裝與升級精靈無法載入共用資料夾清單的問題"
+            zh-CN:
+              - "修复 DSM 7.2.2 之前版本的安装和升级向导无法加载共享文件夹列表的问题"
+            ja:
+              - "DSM 7.2.2 より前のバージョンで、インストールおよびアップグレードウィザードに共有フォルダー一覧が読み込まれない問題を修正"
+            ko:
+              - "DSM 7.2.2 이전 버전의 설치 및 업그레이드 마법사에서 공유 폴더 목록을 불러오지 못하는 문제 수정"
+            de:
+              - "Fehler behoben, durch den die Liste der freigegebenen Ordner im Installations- und Upgrade-Assistenten unter DSM-Versionen vor 7.2.2 nicht geladen wurde"
+            fr:
+              - "Corrige le chargement de la liste des dossiers partagés dans les assistants d’installation et de mise à niveau sur les versions de DSM antérieures à 7.2.2"
+            es:
+              - "Corrige un fallo al cargar la lista de carpetas compartidas en los asistentes de instalación y actualización en versiones de DSM anteriores a la 7.2.2"
+            it:
+              - "Corregge il mancato caricamento dell’elenco delle cartelle condivise nelle procedure guidate di installazione e aggiornamento nelle versioni di DSM precedenti alla 7.2.2"
           3.5.1-0001:
             de:
               - "Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben und Paperless-ngx auf 3.5.1 aktualisieren"
@@ -3060,7 +3079,7 @@ packages:
                 originali verificati
     pins:
       - package: SynoPkgPaperlessNgx
-        version: 3.5.1-0001
+        version: 3.5.1-0002
         arch:
           - apollolake
           - avoton
@@ -3089,9 +3108,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: ea11e83d0215e23f53ecdd2842f70bafa88b4b7ce4885c7a7377a3984a4feae9
-        md5: ac26da19a25ee9d6ada63b4d36ce46d2
-        size: 43418112
+        sha256: e2eb6f554580444ac018bfa34389732df4f2b4a4e556342fe6351c56f6abf9d3
+        md5: 5f87de7f1d3b90fc6b7f12f58fd8be99
+        size: 43430912
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -3109,8 +3128,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T03:00:18Z
-          source_ref: 11fcaf50765a75c1cf7b2aa10b4a541f6d8eac12
+          reviewed_at: 2026-12-04T00:59:21Z
+          source_ref: 03d7a1a5c8cc8747b5b49299444e51974ef3e577
           source_repo: synopackageland/syno-pkg-land-paperless-ngx
   - listed: true
     recommended: false
@@ -3360,7 +3379,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-navidrome
-      release: v0.65.0-0001
+      release: v0.65.0-0002
       access: public
     metadata:
       maintainer: Navidrome
@@ -3370,7 +3389,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://github.com/synopackageland/syno-pkg-land-navidrome
-      source_url: https://github.com/synopackageland/syno-pkg-land-navidrome/tree/v0.64.2-0019
+      source_url: https://github.com/synopackageland/syno-pkg-land-navidrome/tree/v0.65.0-0002
       issues_url: https://github.com/synopackageland/syno-pkg-land-navidrome/issues
       license: GPL-3.0; packaging and identity adapter MIT; dependencies retain their respective licenses
       internet: required
@@ -3438,6 +3457,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgNavidrome/02-album-player-upstream.jpg
       changelog:
         releases:
+          0.65.0-0002:
+            en:
+              - "Fix the blank music shared-folder list in the install and upgrade wizards on DSM 7.2.1"
+            zh-TW:
+              - "修正 DSM 7.2.1 安裝與升級精靈的音樂共用資料夾清單空白問題"
+            zh-CN:
+              - "修复 DSM 7.2.1 安装和升级向导中的音乐共享文件夹列表为空的问题"
+            ja:
+              - "DSM 7.2.1 のインストールおよびアップグレードウィザードで音楽用の共有フォルダー一覧が空になる問題を修正"
+            ko:
+              - "DSM 7.2.1의 설치 및 업그레이드 마법사에서 음악 공유 폴더 목록이 비어 있는 문제 수정"
+            de:
+              - "Leere Liste freigegebener Musikordner im Installations- und Upgrade-Assistenten von DSM 7.2.1 korrigieren"
+            fr:
+              - "Corriger la liste vide des dossiers partagés de musique dans les assistants d’installation et de mise à niveau de DSM 7.2.1"
+            es:
+              - "Corregir la lista vacía de carpetas compartidas de música en los asistentes de instalación y actualización de DSM 7.2.1"
+            it:
+              - "Correggere l’elenco vuoto delle cartelle musicali condivise nelle procedure di installazione e aggiornamento di DSM 7.2.1"
           0.65.0-0001:
             en:
               - "Fix the blank shared-folder list in the DSM 7.2.1 install wizard and update to Navidrome 0.65.0 with Subsonic API keys, playback improvements and security fixes"
@@ -3535,7 +3573,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgNavidrome
-        version: 0.65.0-0001
+        version: 0.65.0-0002
         arch:
           - apollolake
           - avoton
@@ -3564,9 +3602,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: eb3f2bd2b28faf91558d87241e7b6937a4dfe6e16fbe2e0ef1d13959abba9b73
-        md5: 60902c3aa1f34b3add77ba1f31fd68f7
-        size: 50383360
+        sha256: 0681f84bce9a8c95c7c9086643032e15fc74e91385b6b6cae290d5135f95444d
+        md5: 1413a81d8fe448b4ea6c9cb74c767f72
+        size: 50393088
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -3584,8 +3622,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T05:27:29Z
-          source_ref: 275556f4c8186cc598c87a23191f65ded35c49c7
+          reviewed_at: 2026-12-04T00:59:40Z
+          source_ref: 8c964ef7beb372c1339b3996d1f07210bf8aa077
           source_repo: synopackageland/syno-pkg-land-navidrome
 
   - listed: true
@@ -4190,7 +4228,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-ovis
-      release: v0.5.13-0001
+      release: v0.5.13-0002
       access: public
     info:
       displayname: Ovis
@@ -4204,7 +4242,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://ovis.sh/
-      source_url: https://github.com/synopackageland/syno-pkg-land-ovis/tree/v0.5.13-0001
+      source_url: https://github.com/synopackageland/syno-pkg-land-ovis/tree/v0.5.13-0002
       issues_url: https://github.com/synopackageland/syno-pkg-land-ovis/issues
       license: MIT
       upstream:
@@ -4320,6 +4358,25 @@ packages:
           possono essere attivate nelle impostazioni"
       changelog:
         releases:
+          0.5.13-0002:
+            en:
+              - "Restore the shared-folder list in the install wizard on DSM versions before 7.2.2"
+            zh-TW:
+              - "修正 DSM 7.2.2 之前版本的安裝精靈未顯示共用資料夾清單的問題"
+            zh-CN:
+              - "修复 DSM 7.2.2 之前版本的安装向导未显示共享文件夹列表的问题"
+            ja:
+              - "DSM 7.2.2 より前のバージョンでインストールウィザードに共有フォルダーの一覧が表示されない問題を修正"
+            ko:
+              - "DSM 7.2.2 이전 버전의 설치 마법사에 공유 폴더 목록이 표시되지 않는 문제 수정"
+            de:
+              - "Stellt die Liste der freigegebenen Ordner im Installationsassistenten unter DSM-Versionen vor 7.2.2 wieder her"
+            fr:
+              - "Rétablit la liste des dossiers partagés dans l’assistant d’installation sur les versions de DSM antérieures à 7.2.2"
+            es:
+              - "Restaura la lista de carpetas compartidas en el asistente de instalación de las versiones de DSM anteriores a 7.2.2"
+            it:
+              - "Ripristina l’elenco delle cartelle condivise nella procedura guidata di installazione sulle versioni di DSM precedenti alla 7.2.2"
           0.5.13-0001:
             en:
               - "Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls"
@@ -4480,84 +4537,6 @@ packages:
             it:
               - Scegliere una sottocartella NAS per HOME e gli spazi di lavoro, usando l’account del
                 pacchetto senza privilegi root
-          0.5.1-0002:
-            en:
-              - Improve page loading reliability when signing in
-            zh-TW:
-              - 改善登入時的頁面載入穩定性
-            zh-CN:
-              - 改善登录时的页面加载稳定性
-            de:
-              - Zuverlässigkeit beim Laden der Seite während der Anmeldung verbessern
-            fr:
-              - Améliorer la fiabilité du chargement des pages lors de la connexion
-            ja:
-              - ログイン時のページ読み込みの安定性を改善
-            ko:
-              - 로그인 시 페이지 로딩 안정성 개선
-            es:
-              - Mejorar la fiabilidad de carga de las páginas al iniciar sesión
-            it:
-              - Migliorare l’affidabilità del caricamento delle pagine durante l’accesso
-          0.5.1-0001:
-            en:
-              - Upgrade to upstream Ovis 0.5.1 with conversation, terminal and mobile fixes
-              - Find SSH PCs under Devices and PCs > Add a connection > SSH
-              - Preserve SSH keys, aliases and workspaces while repairing container account and home
-                ownership
-              - Rebuild both architectures with SDK 0.53.9 and CLI 0.52.6; retain DSM administrator
-                sign-in
-            zh-TW:
-              - 升級至上游 Ovis 0.5.1，改善對話、終端機與行動裝置體驗
-              - 在 Devices and PCs > Add a connection > SSH 尋找 SSH 電腦
-              - 修正容器帳號與家目錄擁有者，保留 SSH 金鑰、別名與工作區
-              - 使用 SDK 0.53.9 與 CLI 0.52.6 重建兩架構，沿用 DSM 管理員登入
-            zh-CN:
-              - 升级至上游 Ovis 0.5.1，改善对话、终端与移动设备体验
-              - 在 Devices and PCs > Add a connection > SSH 查找 SSH 电脑
-              - 修复容器账户与主目录所有者，保留 SSH 密钥、别名和工作区
-              - 使用 SDK 0.53.9 与 CLI 0.52.6 重建两种架构，沿用 DSM 管理员登录
-            de:
-              - Auf Ovis 0.5.1 mit Korrekturen für Gespräche, Terminal und Mobilgeräte aktualisieren
-              - SSH-PCs unter Devices and PCs > Add a connection > SSH finden
-              - Containerkonto und Home-Eigentümer korrigieren; SSH-Schlüssel, Aliase und
-                Arbeitsbereiche behalten
-              - Beide Architekturen mit SDK 0.53.9 und CLI 0.52.6 neu bauen;
-                DSM-Administratoranmeldung beibehalten
-            fr:
-              - Passer à Ovis 0.5.1 avec des corrections des conversations, du terminal et de
-                l’affichage mobile
-              - Retrouver les PC SSH dans Devices and PCs > Add a connection > SSH
-              - Corriger le compte du conteneur et la propriété du dossier personnel en conservant
-                clés SSH, alias et espaces de travail
-              - Reconstruire les deux architectures avec SDK 0.53.9 et CLI 0.52.6, avec connexion
-                administrateur DSM
-            ja:
-              - 上流 Ovis 0.5.1 に更新し、会話、ターミナル、モバイルの問題を修正
-              - SSH 接続先は Devices and PCs > Add a connection > SSH に移動
-              - コンテナのアカウントとホームの所有権を修正し、SSH 鍵、別名、ワークスペースを保持
-              - SDK 0.53.9 と CLI 0.52.6 で両アーキテクチャを再ビルドし、DSM 管理者ログインを維持
-            ko:
-              - 업스트림 Ovis 0.5.1로 업데이트하여 대화, 터미널 및 모바일 문제 수정
-              - Devices and PCs > Add a connection > SSH에서 SSH PC 찾기
-              - 컨테이너 계정과 홈 소유권을 수정하면서 SSH 키, 별칭 및 작업 공간 유지
-              - SDK 0.53.9와 CLI 0.52.6으로 두 아키텍처를 다시 빌드하고 DSM 관리자 로그인 유지
-            es:
-              - Actualizar a Ovis 0.5.1 con correcciones de conversaciones, terminal y dispositivos
-                móviles
-              - Encontrar los PC SSH en Devices and PCs > Add a connection > SSH
-              - Corregir la cuenta del contenedor y la propiedad del directorio personal conservando
-                claves SSH, alias y espacios de trabajo
-              - Reconstruir ambas arquitecturas con SDK 0.53.9 y CLI 0.52.6 y mantener el acceso de
-                administrador DSM
-            it:
-              - Aggiornare a Ovis 0.5.1 con correzioni per conversazioni, terminale e dispositivi
-                mobili
-              - Trovare i PC SSH in Devices and PCs > Add a connection > SSH
-              - Correggere l’account del contenitore e la proprietà della home mantenendo chiavi
-                SSH, alias e spazi di lavoro
-              - Ricostruire entrambe le architetture con SDK 0.53.9 e CLI 0.52.6 mantenendo
-                l’accesso amministratore DSM
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/Ovis/01-welcome.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/Ovis/02-agent-setup.png
@@ -4565,7 +4544,7 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/Ovis/03-phone-welcome.png
     pins:
       - package: Ovis
-        version: 0.5.13-0001
+        version: 0.5.13-0002
         arch:
           - apollolake
           - avoton
@@ -4594,30 +4573,30 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: eae14ce209e6972a20f7fa6545ba08af4b0719c1bd40e0e5903086f5300b97a2
-        md5: 0a80b081434eee9cac83947a6741439c
-        size: 31463936
+        sha256: 081f33b102c3abef376da46715acb707a619e64a99b055fc32ec2ee5c1e73a3c
+        md5: f9e0ef9c6dd5ee0e7af08d324a793a6e
+        size: 31472128
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T05:52:48Z
-          source_ref: 58308c092cf197bb2652075a8ee1dae98b06b560
+          reviewed_at: 2026-12-04T01:00:16Z
+          source_ref: 88747040b585b684a39a87c739f2f3015845752f
           source_repo: synopackageland/syno-pkg-land-ovis
       - package: Ovis
-        version: 0.5.13-0001
+        version: 0.5.13-0002
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 0a9ebdf28cf2fb8a3448d7f9d50d37bbdf69da977be5d5d292fa04f00d049c6b
-        md5: a321fb5013d84ebf6031ef15174cb2a9
-        size: 28718592
+        sha256: 4e93de1f99dd3cd43a2f529ab2611e4a2ff05bb4fd92ab4b9599af62f07f1812
+        md5: 4515785db853c0fe67843586072142c8
+        size: 28726784
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T05:52:48Z
-          source_ref: 58308c092cf197bb2652075a8ee1dae98b06b560
+          reviewed_at: 2026-12-04T01:00:16Z
+          source_ref: 88747040b585b684a39a87c739f2f3015845752f
           source_repo: synopackageland/syno-pkg-land-ovis
 
 
