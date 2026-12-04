@@ -2097,7 +2097,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-audiobookshelf
-      release: v2.38.0-0002
+      release: v2.38.0-0003
       access: private
     metadata:
       maintainer: advplyr
@@ -2107,7 +2107,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://github.com/synopackageland/syno-pkg-land-audiobookshelf
-      source_url: https://github.com/synopackageland/syno-pkg-land-audiobookshelf/tree/v2.38.0-0002
+      source_url: https://github.com/synopackageland/syno-pkg-land-audiobookshelf/tree/v2.38.0-0003
       issues_url: https://github.com/synopackageland/syno-pkg-land-audiobookshelf/issues
       license: GPL-3.0; dependencies retain their own licenses
       internet: required
@@ -2175,6 +2175,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgAudiobookshelf/02-library-player-upstream.png
       changelog:
         releases:
+          2.38.0-0003:
+            en:
+              - "Fix an empty shared folder list in the installation and upgrade wizards on DSM 7.2.1"
+            zh-TW:
+              - "修正 DSM 7.2.1 安裝與升級精靈的共用資料夾清單空白問題"
+            zh-CN:
+              - "修复 DSM 7.2.1 安装和升级向导中的共享文件夹列表空白问题"
+            ja:
+              - "DSM 7.2.1 のインストールおよびアップグレードウィザードで共有フォルダー一覧が空になる問題を修正"
+            ko:
+              - "DSM 7.2.1 설치 및 업그레이드 마법사에서 공유 폴더 목록이 비어 있는 문제 수정"
+            de:
+              - "Fehler mit leerer Liste freigegebener Ordner in den Installations- und Upgrade-Assistenten unter DSM 7.2.1 behoben"
+            fr:
+              - "Correction de la liste vide des dossiers partagés dans les assistants d’installation et de mise à niveau sous DSM 7.2.1"
+            es:
+              - "Se corrige la lista vacía de carpetas compartidas en los asistentes de instalación y actualización de DSM 7.2.1"
+            it:
+              - "Corretto l’elenco vuoto delle cartelle condivise nelle procedure guidate di installazione e aggiornamento su DSM 7.2.1"
           2.38.0-0002:
             en:
               - "Fix the empty shared-folder list in the install wizard on DSM 7.2.1"
@@ -2291,7 +2310,7 @@ packages:
               - Correggere l'accesso a DSM quando l'app viene aperta tramite HTTP
     pins:
       - package: SynoPkgAudiobookshelf
-        version: 2.38.0-0002
+        version: 2.38.0-0003
         arch:
           - apollolake
           - avoton
@@ -2320,9 +2339,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 4b69fbbe9638565a71acd7e8ab37df5f6f2ced1a9a6c893e0b2bf4975eff737f
-        md5: 95a6fd2b926b3599058507e23c8da342
-        size: 38618624
+        sha256: d9a004300d4a306c65af3276c498b888721022b8bfcd8d3df6a38c6d3d502333
+        md5: 05a4e9baa650c16dbe53f5d3c1dbc757
+        size: 38632448
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -2340,8 +2359,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T03:16:56Z
-          source_ref: 3f47de37622182dedf0fa2be943a676826e13ebd
+          reviewed_at: 2026-12-04T00:51:58Z
+          source_ref: 9c08f98f3abd67ac4c9b35679635b1ae5a52ccb6
           source_repo: synopackageland/syno-pkg-land-audiobookshelf
   - listed: true
     recommended: false
@@ -2352,7 +2371,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-jellyfin
-      release: v12.4-0013
+      release: v12.4-0014
       access: private
     metadata:
       maintainer: Jellyfin
@@ -2362,7 +2381,7 @@ packages:
       contact_email: support@synopkgland.com
       support_email: support@synopkgland.com
       homepage: https://github.com/synopackageland/syno-pkg-land-jellyfin
-      source_url: https://github.com/synopackageland/syno-pkg-land-jellyfin/tree/v12.4-0009
+      source_url: https://github.com/synopackageland/syno-pkg-land-jellyfin/tree/v12.4-0014
       issues_url: https://github.com/synopackageland/syno-pkg-land-jellyfin/issues
       license: GPL-2.0-or-later; SSO plugin and integration GPL-3.0; dependencies retain their own licenses
       internet: required
@@ -2431,6 +2450,25 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgJellyfin/03-movie-details-upstream.jpg
       changelog:
         releases:
+          12.4-0014:
+            en:
+              - "Fix loading of the shared-folder list in the install and upgrade wizards on DSM versions earlier than 7.2.2"
+            zh-TW:
+              - "修正 DSM 7.2.2 以前版本的安裝與升級精靈無法載入共用資料夾清單的問題"
+            zh-CN:
+              - "修复 DSM 7.2.2 之前版本的安装和升级向导无法加载共享文件夹列表的问题"
+            ja:
+              - "DSM 7.2.2 より前のバージョンでインストールおよびアップグレードウィザードに共有フォルダー一覧が読み込まれない問題を修正"
+            ko:
+              - "DSM 7.2.2 이전 버전의 설치 및 업그레이드 마법사에서 공유 폴더 목록이 로드되지 않는 문제 수정"
+            de:
+              - "Fehler beim Laden der Liste freigegebener Ordner im Installations- und Upgrade-Assistenten unter DSM-Versionen vor 7.2.2 beheben"
+            fr:
+              - "Corriger le chargement de la liste des dossiers partagés dans les assistants d’installation et de mise à niveau sur les versions de DSM antérieures à 7.2.2"
+            es:
+              - "Corregir la carga de la lista de carpetas compartidas en los asistentes de instalación y actualización en versiones de DSM anteriores a 7.2.2"
+            it:
+              - "Correggere il caricamento dell’elenco delle cartelle condivise nelle procedure guidate di installazione e aggiornamento nelle versioni di DSM precedenti alla 7.2.2"
           12.4-0013:
             en:
               - "Fix the blank shared-folder list in the install wizard on DSM 7.2.1"
@@ -2530,7 +2568,7 @@ packages:
                 richiesto
     pins:
       - package: SynoPkgJellyfin
-        version: 12.4-0013
+        version: 12.4-0014
         arch:
           - apollolake
           - avoton
@@ -2559,9 +2597,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: b2006b21784dcc18c4e8d94ec8ad7bb4ac18811726c5172920296a716d1ec713
-        md5: 3f631a1fa0b2632f5455e3f12e3fd1f6
-        size: 41886208
+        sha256: e2390c08520368fe93cfc6145df42128cd7ab6969f98a3b5b9698face4086e5c
+        md5: a66c48a51a120b384dd3f06511eea2a6
+        size: 41896960
         facts:
           built_with: sdk
           sdk_backend: binary
@@ -2579,8 +2617,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-03T03:24:58Z
-          source_ref: aef4b102afa4ae9592a13ac85c08e04d39a78dd5
+          reviewed_at: 2026-12-04T00:51:36Z
+          source_ref: 4cf9e7faaa8ab6e141641fd3eec80293be063ae9
           source_repo: synopackageland/syno-pkg-land-jellyfin
 
   - listed: true
