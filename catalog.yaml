@@ -315,7 +315,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: v0.1.0-0193
+      release: v0.1.0-0194
       access: public
     metadata:
       guides:
@@ -593,6 +593,43 @@ packages:
           Accedi con un account amministratore DSM
       changelog:
         releases:
+          0.1.0-0194:
+            en:
+              - "Connect keeps serving DSM and native app paths after local HTTPS certificate renewal or replacement, including self-signed and private-CA certificates. Existing own domains recover on upgrade"
+              - "Connect now supports DSM 7.1.1 and later; the phone page and connection guide move to Syno Connect Mobile for DSM 7.2 and later"
+              - "Install Syno Connect Mobile to use /m. Remove the old Home Screen icon and add /m again. You may need to add your NAS devices again"
+            zh-TW:
+              - "DSM 本機 HTTPS 憑證續期或更換後，Connect 仍可提供 DSM 與原生 App 網址，包含自簽和私有 CA 憑證。既有自有網域會在升級時自動恢復"
+              - "Connect 支援 DSM 7.1.1 以上；手機頁面與連線說明移至 Syno Connect Mobile，需要 DSM 7.2 以上"
+              - "安裝 Syno Connect Mobile 後即可使用 /m。請刪除舊的主畫面圖示，再從 /m 加入主畫面。可能需要重新新增 NAS 清單中的裝置"
+            zh-CN:
+              - "DSM 本地 HTTPS 证书续期或更换后，Connect 仍可提供 DSM 和原生应用地址，包括自签名和私有 CA 证书。已有自有域名会在升级时自动恢复"
+              - "Connect 支持 DSM 7.1.1 及更高版本；手机页面和连接说明移至 Syno Connect Mobile，需要 DSM 7.2 或更高版本"
+              - "安装 Syno Connect Mobile 后即可使用 /m。请删除旧的主屏幕图标，再从 /m 添加到主屏幕。可能需要重新添加 NAS 设备"
+            de:
+              - "Nach Erneuerung oder Austausch des lokalen HTTPS-Zertifikats bleiben DSM und native Apps erreichbar, auch mit selbst signierten oder privaten CA-Zertifikaten. Eigene Domains werden beim Aktualisieren wiederhergestellt"
+              - "Connect unterstützt DSM ab 7.1.1. Die mobile Seite und die Verbindungsanleitung stehen in Syno Connect Mobile ab DSM 7.2 zur Verfügung"
+              - "Installieren Sie Syno Connect Mobile für /m. Entfernen Sie das alte Startbildschirm-Symbol und fügen Sie /m erneut hinzu. Ihre NAS-Geräte müssen Sie eventuell neu hinzufügen"
+            fr:
+              - "DSM et ses applications natives restent accessibles après le renouvellement ou le remplacement du certificat HTTPS local, y compris les certificats autosignés ou émis par une autorité privée. Les domaines personnels sont rétablis à la mise à jour"
+              - "Connect prend en charge DSM 7.1.1 et ultérieur. La page mobile et le guide de connexion passent dans Syno Connect Mobile pour DSM 7.2 et ultérieur"
+              - "Installez Syno Connect Mobile pour utiliser /m. Supprimez l’ancienne icône et ajoutez /m à l’écran d’accueil. Vous devrez peut-être ajouter à nouveau vos NAS"
+            es:
+              - "DSM y sus aplicaciones nativas siguen accesibles al renovar o reemplazar el certificado HTTPS local, incluidos los certificados autofirmados y los de una CA privada. Los dominios propios se recuperan al actualizar"
+              - "Connect admite DSM 7.1.1 y posteriores. La página móvil y la guía de conexión pasan a Syno Connect Mobile para DSM 7.2 y posteriores"
+              - "Instala Syno Connect Mobile para usar /m. Elimina el icono anterior y vuelve a añadir /m a la pantalla de inicio. Puede que tengas que volver a añadir tus NAS"
+            it:
+              - "DSM e le app native restano accessibili dopo il rinnovo o la sostituzione del certificato HTTPS locale, anche con certificati autofirmati o di una CA privata. I domini personalizzati vengono ripristinati durante l’aggiornamento"
+              - "Connect supporta DSM 7.1.1 e versioni successive. La pagina mobile e le istruzioni di connessione passano a Syno Connect Mobile per DSM 7.2 e successivi"
+              - "Installa Syno Connect Mobile per usare /m. Elimina la vecchia icona e aggiungi di nuovo /m alla schermata Home. Potrebbe essere necessario aggiungere nuovamente i NAS"
+            ja:
+              - "自己署名またはプライベート CA の証明書を含め、ローカル HTTPS 証明書を更新・交換した後も DSM と純正アプリの URL を使用できます。既存の独自ドメインはアップグレード時に自動復旧します"
+              - "Connect は DSM 7.1.1 以降に対応しました。スマートフォン用ページと接続手順は DSM 7.2 以降向けの Syno Connect Mobile に移りました"
+              - "Syno Connect Mobile をインストールして /m を開き、以前のホーム画面アイコンを削除して /m を追加し直してください。NAS の再登録が必要な場合があります"
+            ko:
+              - "자체 서명 또는 사설 CA 인증서를 포함해 로컬 HTTPS 인증서를 갱신하거나 교체한 뒤에도 DSM과 기본 앱 주소가 작동합니다. 기존 사용자 도메인은 업그레이드 시 자동 복구됩니다"
+              - "Connect는 DSM 7.1.1 이상을 지원합니다. 휴대폰 페이지와 연결 안내는 DSM 7.2 이상용 Syno Connect Mobile로 이동했습니다"
+              - "Syno Connect Mobile을 설치해 /m을 사용하세요. 이전 홈 화면 아이콘을 삭제하고 /m을 다시 추가하세요. NAS 장치를 다시 추가해야 할 수 있습니다"
           0.1.0-0193:
             en:
               - "Cloudflare: the own domain, Free link and temporary address no longer show an upload limit"
@@ -809,27 +846,21 @@ packages:
                 Cloudflare e le credenziali sono esclusi
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/01-overview-0182-en.png
-        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/02-dsm-on-your-phone-0182-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/03-compare-0182-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-app-urls-0182-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/05-settings-0182-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/06-cloudflare-temporary-0193-en.png
-      screenshots_mobile:
-        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/01-phone-overview-0190-en.png
-        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/02-phone-apps-0182-en.png
-        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/03-phone-storage-manager-0182-en.png
-        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-phone-nas-status-0182-en.png
     pins:
       - package: SynoPkgConnect
-        version: 0.1.0-0193
+        version: 0.1.0-0194
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 5f356d35913d4e725b0a3acf0e2ebee202bde4e8ba3bb4f0034f3fa4946add94
-        md5: 33b69276ec162f3b55747d915f17aa17
-        size: 18176000
+        sha256: c44be3d38799ab989dd1a8a8e6c3b5bfd8be8653a317f45253adc422c93052e2
+        md5: db9c0b5c3348fe27700215c127fb5aea
+        size: 16465920
         facts:
           built_with: sdk
           sdk_backend: go
@@ -846,19 +877,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-21T08:39:34Z
-          source_ref: e2fa3b5aae3fd30034ab0acc04a99bf730e9ed3f
+          reviewed_at: 2026-12-06T10:57:44Z
+          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0193
+        version: 0.1.0-0194
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 47b17b284eae12efcd400a019304a587ba0a03d4c6ee5fd1462a2d4848db5d82
-        md5: 399e1e46449e6d3eb75c96375e656ebb
-        size: 18769920
+        sha256: 2542e8b65f553cf964241c07f32b4ebccbe6ee29af68aba9b8e6b9dea5ec0ac7
+        md5: df555fa82dbfc61341af4e5edee02cfe
+        size: 17100800
         facts:
           built_with: sdk
           sdk_backend: go
@@ -875,11 +906,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-21T08:39:34Z
-          source_ref: e2fa3b5aae3fd30034ab0acc04a99bf730e9ed3f
+          reviewed_at: 2026-12-06T10:57:57Z
+          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0193
+        version: 0.1.0-0194
         arch:
           - apollolake
           - avoton
@@ -908,9 +939,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 09e87a2a5ed9e4a3090c0da6bc44a74e4a40c08257853f1371122c585aba333f
-        md5: 79be4cd6517f42c7e5923115741dedcd
-        size: 19558400
+        sha256: 7a790aa55ab24330756d1de0c38643e6613dafde0a006bb13449cd68ae61253c
+        md5: 51c042346f7f9c88a5d9676478c1e356
+        size: 17950720
         facts:
           built_with: sdk
           sdk_backend: go
@@ -927,8 +958,178 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-21T08:39:34Z
-          source_ref: e2fa3b5aae3fd30034ab0acc04a99bf730e9ed3f
+          reviewed_at: 2026-12-06T10:58:07Z
+          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          source_repo: synopackageland/syno-pkg-land-connect
+  - category: network
+    order: 21
+    publisher: synopackageland
+    source:
+      kind: github-release
+      repo: synopackageland/syno-pkg-land-connect
+      release: mobile-v0.1.0-0001
+      access: public
+    metadata:
+      maintainer: Syno Package Land
+      maintainer_url: https://synopkgland.com/
+      support_email: support@synopkgland.com
+      homepage: https://synopkgland.com/
+      source_url: https://github.com/synopackageland/syno-pkg-land-connect
+      description:
+        en: "Open your NAS in a phone browser and add it to the Home Screen"
+        zh-TW: "在手機瀏覽器開啟 NAS 並加入主畫面"
+        zh-CN: "在手机浏览器中打开 NAS 并添加到主屏幕"
+        de: "NAS im Handy-Browser öffnen und zum Startbildschirm hinzufügen"
+        fr: "Ouvrez votre NAS dans le navigateur mobile et ajoutez-le à l’écran d’accueil"
+        es: "Abre el NAS en el navegador del teléfono y añádelo a la pantalla de inicio"
+        it: "Apri il NAS nel browser del telefono e aggiungilo alla schermata Home"
+        ja: "スマートフォンのブラウザで NAS を開いてホーム画面に追加できます"
+        ko: "휴대폰 브라우저에서 NAS를 열고 홈 화면에 추가"
+      long_description:
+        en: "On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
+        zh-TW: "在 DSM 7.2 以上使用手機開啟 /m、掃描 QR Code 或加入主畫面。如已使用 Connect，請先升級 Connect 再安裝 Mobile"
+        zh-CN: "在 DSM 7.2 及更高版本上用手机打开 /m、扫描二维码或添加到主屏幕。如已使用 Connect，请先升级 Connect 再安装 Mobile"
+        de: "Unter DSM ab 7.2 öffnen Sie /m am Handy, scannen den QR-Code oder fügen die Seite zum Startbildschirm hinzu. Aktualisieren Sie ein vorhandenes Connect vor der Installation von Mobile"
+        fr: "Sous DSM 7.2 ou ultérieur, ouvrez /m sur votre téléphone, scannez le code QR ou ajoutez la page à l’écran d’accueil. Si vous utilisez Connect, mettez-le à jour avant d’installer Mobile"
+        es: "Con DSM 7.2 o posterior, abre /m en el teléfono, escanea el código QR o añade la página a la pantalla de inicio. Si usas Connect, actualízalo antes de instalar Mobile"
+        it: "Su DSM 7.2 o successivo apri /m sul telefono, scansiona il codice QR o aggiungi la pagina alla schermata Home. Se usi Connect, aggiornalo prima di installare Mobile"
+        ja: "DSM 7.2 以降でスマートフォンから /m を開くか、QR コードを読み取ってホーム画面に追加できます。Connect をお使いの場合は、Mobile のインストール前に Connect を更新してください"
+        ko: "DSM 7.2 이상에서 휴대폰으로 /m을 열거나 QR 코드를 스캔하고 홈 화면에 추가할 수 있습니다. Connect 사용자는 Mobile을 설치하기 전에 Connect를 업데이트하세요"
+      changelog:
+        releases:
+          0.1.0-0001:
+            en:
+              - "On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
+            zh-TW:
+              - "在 DSM 7.2 以上使用手機開啟 /m、掃描 QR Code 或加入主畫面。如已使用 Connect，請先升級 Connect 再安裝 Mobile"
+            zh-CN:
+              - "在 DSM 7.2 及更高版本上用手机打开 /m、扫描二维码或添加到主屏幕。如已使用 Connect，请先升级 Connect 再安装 Mobile"
+            de:
+              - "Unter DSM ab 7.2 öffnen Sie /m am Handy, scannen den QR-Code oder fügen die Seite zum Startbildschirm hinzu. Aktualisieren Sie ein vorhandenes Connect vor der Installation von Mobile"
+            fr:
+              - "Sous DSM 7.2 ou ultérieur, ouvrez /m sur votre téléphone, scannez le code QR ou ajoutez la page à l’écran d’accueil. Si vous utilisez Connect, mettez-le à jour avant d’installer Mobile"
+            es:
+              - "Con DSM 7.2 o posterior, abre /m en el teléfono, escanea el código QR o añade la página a la pantalla de inicio. Si usas Connect, actualízalo antes de instalar Mobile"
+            it:
+              - "Su DSM 7.2 o successivo apri /m sul telefono, scansiona il codice QR o aggiungi la pagina alla schermata Home. Se usi Connect, aggiornalo prima di installare Mobile"
+            ja:
+              - "DSM 7.2 以降でスマートフォンから /m を開くか、QR コードを読み取ってホーム画面に追加できます。Connect をお使いの場合は、Mobile のインストール前に Connect を更新してください"
+            ko:
+              - "DSM 7.2 이상에서 휴대폰으로 /m을 열거나 QR 코드를 스캔하고 홈 화면에 추가할 수 있습니다. Connect 사용자는 Mobile을 설치하기 전에 Connect를 업데이트하세요"
+      screenshots:
+        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnectMobile/01-connect-guide-0001-en.png
+      screenshots_mobile:
+        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/01-phone-overview-0190-en.png
+        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/02-phone-apps-0182-en.png
+        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/03-phone-storage-manager-0182-en.png
+        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-phone-nas-status-0182-en.png
+    pins:
+      - package: SynoPkgConnectMobile
+        version: 0.1.0-0001
+        arch:
+          - armada37xx
+          - rtd1296
+          - rtd1619
+          - rtd1619b
+        sha256: 300e3bb120a4cdba5eb4f5821520e7495833992a86969847d38e2ff3e40f9532
+        md5: dc9bd30e4e704db8999c0dd15f65af8d
+        size: 5676544
+        facts:
+          built_with: sdk
+          sdk_backend: go
+          root_access: none
+          runs: native
+          access: admins
+          account: dsm
+          opens: dsm
+          requires: []
+          conflicts: []
+          shared_folders: []
+          signed: false
+        review:
+          type: reviewed
+          reviewer: synopackageland
+          reviewed_at: 2026-12-06T10:58:12Z
+          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          source_repo: synopackageland/syno-pkg-land-connect
+      - package: SynoPkgConnectMobile
+        version: 0.1.0-0001
+        arch:
+          - alpine
+          - alpine4k
+          - armada38x
+          - monaco
+        sha256: 9636de16175d2904463aeb4acc6041ca3e2650f8ee3b5731b4c712e21f90fdd2
+        md5: 0f6d5455442cac0d1825b86f31d639bc
+        size: 5863936
+        facts:
+          built_with: sdk
+          sdk_backend: go
+          root_access: none
+          runs: native
+          access: admins
+          account: dsm
+          opens: dsm
+          requires: []
+          conflicts: []
+          shared_folders: []
+          signed: false
+        review:
+          type: reviewed
+          reviewer: synopackageland
+          reviewed_at: 2026-12-06T10:58:18Z
+          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          source_repo: synopackageland/syno-pkg-land-connect
+      - package: SynoPkgConnectMobile
+        version: 0.1.0-0001
+        arch:
+          - apollolake
+          - avoton
+          - braswell
+          - broadwell
+          - broadwellnk
+          - broadwellnkv2
+          - broadwellntb
+          - broadwellntbap
+          - bromolow
+          - cedarview
+          - coffeelake
+          - denverton
+          - epyc7002
+          - epyc7003
+          - epyc7003ntb
+          - geminilake
+          - geminilakenk
+          - grantley
+          - icelaked
+          - kvmcloud
+          - kvmx64
+          - purley
+          - r1000
+          - r1000nk
+          - skylaked
+          - v1000
+          - v1000nk
+        sha256: 4b237da1422f6f02ebf7b4f7f4d73b204b525fe8963212f7bed75be5c4110df5
+        md5: b3c5de0d98d972ee9ddcab284841d472
+        size: 6009344
+        facts:
+          built_with: sdk
+          sdk_backend: go
+          root_access: none
+          runs: native
+          access: admins
+          account: dsm
+          opens: dsm
+          requires: []
+          conflicts: []
+          shared_folders: []
+          signed: false
+        review:
+          type: reviewed
+          reviewer: synopackageland
+          reviewed_at: 2026-12-06T10:58:23Z
+          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
           source_repo: synopackageland/syno-pkg-land-connect
   - recommended: true
     category: files
