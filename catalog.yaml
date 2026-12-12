@@ -315,7 +315,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: v0.1.0-0194
+      release: v0.1.0-0195
       access: public
     metadata:
       guides:
@@ -593,6 +593,34 @@ packages:
           Accedi con un account amministratore DSM
       changelog:
         releases:
+          0.1.0-0195:
+            en:
+              - "Apps and DSM opened through Cloudflare or Tailscale now receive the visitor's real address in X-Real-IP, instead of 127.0.0.1"
+              - "Sign-ins made through Connect before this upgrade sign out once; sign in again"
+            zh-TW:
+              - "透過 Cloudflare 或 Tailscale 開啟時，App 與 DSM 現在會在 X-Real-IP 收到訪客的真實位址，而非 127.0.0.1"
+              - "升級前透過 Connect 進行的登入會登出一次，請重新登入"
+            zh-CN:
+              - "通过 Cloudflare 或 Tailscale 打开时，应用和 DSM 现在会在 X-Real-IP 中收到访客的真实地址，而不是 127.0.0.1"
+              - "升级前通过 Connect 进行的登录会退出一次，请重新登录"
+            de:
+              - "Über Cloudflare oder Tailscale geöffnet, erhalten Apps und DSM jetzt die echte Adresse des Besuchers in X-Real-IP statt 127.0.0.1"
+              - "Anmeldungen, die vor diesem Update über Connect erfolgt sind, werden einmal abgemeldet; melden Sie sich erneut an"
+            fr:
+              - "Ouvertes via Cloudflare ou Tailscale, les applications et DSM reçoivent désormais l’adresse réelle du visiteur dans X-Real-IP au lieu de 127.0.0.1"
+              - "Les connexions ouvertes via Connect avant cette mise à jour sont déconnectées une fois ; reconnectez-vous"
+            es:
+              - "Al abrirse por Cloudflare o Tailscale, las aplicaciones y DSM reciben ahora la dirección real del visitante en X-Real-IP en lugar de 127.0.0.1"
+              - "Los inicios de sesión hechos a través de Connect antes de esta actualización se cierran una vez; vuelve a iniciar sesión"
+            it:
+              - "Se aperte tramite Cloudflare o Tailscale, le app e DSM ricevono ora l’indirizzo reale del visitatore in X-Real-IP invece di 127.0.0.1"
+              - "Gli accessi effettuati tramite Connect prima di questo aggiornamento vengono disconnessi una volta; accedi di nuovo"
+            ja:
+              - "Cloudflare または Tailscale 経由で開いたとき、アプリと DSM は 127.0.0.1 ではなく訪問者の実際のアドレスを X-Real-IP で受け取るようになりました"
+              - "アップグレード前に Connect 経由で行ったサインインは一度サインアウトされます。もう一度サインインしてください"
+            ko:
+              - "Cloudflare 또는 Tailscale을 통해 열면 앱과 DSM이 이제 127.0.0.1 대신 방문자의 실제 주소를 X-Real-IP로 받습니다"
+              - "업그레이드 전에 Connect를 통해 한 로그인은 한 번 로그아웃됩니다. 다시 로그인하세요"
           0.1.0-0194:
             en:
               - "Connect keeps serving DSM and native app paths after local HTTPS certificate renewal or replacement, including self-signed and private-CA certificates. Existing own domains recover on upgrade"
@@ -852,15 +880,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/06-cloudflare-temporary-0193-en.png
     pins:
       - package: SynoPkgConnect
-        version: 0.1.0-0194
+        version: 0.1.0-0195
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: c44be3d38799ab989dd1a8a8e6c3b5bfd8be8653a317f45253adc422c93052e2
-        md5: db9c0b5c3348fe27700215c127fb5aea
-        size: 16465920
+        sha256: 7487cf4f9dd6d728849a1a7ee6ff22b0ecfbd39334278a7656346b97c7385023
+        md5: 3a782abbee4c59733b04a4d1ddac27eb
+        size: 16783360
         facts:
           built_with: sdk
           sdk_backend: go
@@ -877,19 +905,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-06T10:57:44Z
-          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          reviewed_at: 2026-12-12T08:27:12Z
+          source_ref: 5c0d2d7ab206fe871e4958186cb80d2c9c5b5118
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0194
+        version: 0.1.0-0195
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 2542e8b65f553cf964241c07f32b4ebccbe6ee29af68aba9b8e6b9dea5ec0ac7
-        md5: df555fa82dbfc61341af4e5edee02cfe
-        size: 17100800
+        sha256: 4000abf0b0b6658f1ec5e53111ebd06f376916566c0af6789ef67ded473b2350
+        md5: 080d555f6575bd4542fb015bd30eac28
+        size: 17377280
         facts:
           built_with: sdk
           sdk_backend: go
@@ -906,11 +934,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-06T10:57:57Z
-          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          reviewed_at: 2026-12-12T08:27:12Z
+          source_ref: 5c0d2d7ab206fe871e4958186cb80d2c9c5b5118
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0194
+        version: 0.1.0-0195
         arch:
           - apollolake
           - avoton
@@ -939,9 +967,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 7a790aa55ab24330756d1de0c38643e6613dafde0a006bb13449cd68ae61253c
-        md5: 51c042346f7f9c88a5d9676478c1e356
-        size: 17950720
+        sha256: 171c25c4ca9932b2ebe44dc6eb190d0ee7c615b9f0677a701d93718194e6f3bf
+        md5: e58cc6958ba1f71fec79da8745acf110
+        size: 18165760
         facts:
           built_with: sdk
           sdk_backend: go
@@ -958,8 +986,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-06T10:58:07Z
-          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          reviewed_at: 2026-12-12T08:27:12Z
+          source_ref: 5c0d2d7ab206fe871e4958186cb80d2c9c5b5118
           source_repo: synopackageland/syno-pkg-land-connect
   - category: network
     order: 21
