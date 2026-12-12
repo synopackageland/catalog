@@ -43,8 +43,12 @@ The example is abbreviated, not a valid complete listing. Each language value
 in `releases` or `unrecorded` is a nonempty list of plain-text note items. Release
 keys are exact SPK versions without a `v` prefix; keep them newest first. Recover
 versions from catalog git history and corresponding package release records.
-Unrecoverable records retain their original notes in `unrecorded`. All existing
-history stays in this file; do not trim it when adding a new release.
+Unrecoverable records retain their original notes in `unrecorded`. `releases`
+keeps at most the 8 most recent records; drop older ones when adding a new
+release. A package's metadata, guides excluded, must stay under 32,000 characters
+of JSON (the package source rejects larger entries). If it still does not fit,
+condense the oldest unpinned releases into one short `unrecorded` entry, newest
+first, naming the version range. Never shorten `long_description` to make room.
 
 Before pinning a new version, add its nine-language note lists once under
 `metadata.changelog.releases.<version>`. The check rejects every pin without an
