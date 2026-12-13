@@ -315,7 +315,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: v0.1.0-0195
+      release: v0.1.0-0196
       access: public
     metadata:
       guides:
@@ -593,6 +593,25 @@ packages:
           Accedi con un account amministratore DSM
       changelog:
         releases:
+          0.1.0-0196:
+            en:
+              - "Sign-in checks that use cached keys no longer stall while Cloudflare Access refreshes its keys"
+            zh-TW:
+              - "更新 Cloudflare Access 金鑰時，使用快取金鑰的登入驗證不再卡住"
+            zh-CN:
+              - "更新 Cloudflare Access 密钥时，使用缓存密钥的登录验证不再卡住"
+            de:
+              - "Anmeldungen mit zwischengespeicherten Schlüsseln werden auch während der Schlüsselaktualisierung von Cloudflare Access ohne Wartezeit geprüft"
+            fr:
+              - "La vérification des connexions avec les clés en cache se poursuit pendant la mise à jour des clés Cloudflare Access"
+            ja:
+              - "Cloudflare Access の鍵の更新中も、キャッシュ済みの鍵を使ったサインインの確認が滞らなくなりました"
+            ko:
+              - "Cloudflare Access 키를 갱신하는 동안에도 캐시된 키를 사용하는 로그인 확인이 지연되지 않습니다"
+            es:
+              - "La verificación de inicio de sesión con claves en caché continúa mientras se actualizan las claves de Cloudflare Access"
+            it:
+              - "La verifica degli accessi con le chiavi in cache prosegue durante l’aggiornamento delle chiavi di Cloudflare Access"
           0.1.0-0195:
             en:
               - "Apps and DSM opened through Cloudflare or Tailscale now receive the visitor's real address in X-Real-IP, instead of 127.0.0.1"
@@ -732,14 +751,14 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/06-cloudflare-temporary-0193-en.png
     pins:
       - package: SynoPkgConnect
-        version: 0.1.0-0195
+        version: 0.1.0-0196
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 7487cf4f9dd6d728849a1a7ee6ff22b0ecfbd39334278a7656346b97c7385023
-        md5: 3a782abbee4c59733b04a4d1ddac27eb
+        sha256: 72c1ebc920adac2074e1c44b33045be9d023ad6c456ee807066c966ed865d586
+        md5: 6356c90aab8dcb052800b6cdbc17ab5b
         size: 16783360
         facts:
           built_with: sdk
@@ -757,18 +776,18 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-12T08:27:12Z
-          source_ref: 5c0d2d7ab206fe871e4958186cb80d2c9c5b5118
+          reviewed_at: 2026-12-13T14:48:00Z
+          source_ref: 836bc2cba24f37e86f39d8b55b5bd38c878b0a06
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0195
+        version: 0.1.0-0196
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 4000abf0b0b6658f1ec5e53111ebd06f376916566c0af6789ef67ded473b2350
-        md5: 080d555f6575bd4542fb015bd30eac28
+        sha256: 75a68d7cacb5d7fe9d4e61a89c0564fec32fd54387dbc70374e03454f7564c52
+        md5: 4ef0312998b9ee1ef7387035d6ddd135
         size: 17377280
         facts:
           built_with: sdk
@@ -786,11 +805,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-12T08:27:12Z
-          source_ref: 5c0d2d7ab206fe871e4958186cb80d2c9c5b5118
+          reviewed_at: 2026-12-13T14:48:00Z
+          source_ref: 836bc2cba24f37e86f39d8b55b5bd38c878b0a06
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0195
+        version: 0.1.0-0196
         arch:
           - apollolake
           - avoton
@@ -819,8 +838,8 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 171c25c4ca9932b2ebe44dc6eb190d0ee7c615b9f0677a701d93718194e6f3bf
-        md5: e58cc6958ba1f71fec79da8745acf110
+        sha256: 0a1d33b934d2e8fd0749c008f9bbb99311d35d70ce018ebc9f59d026d608cfc6
+        md5: 1e14b119db6fceadc5882685123aceef
         size: 18165760
         facts:
           built_with: sdk
@@ -838,8 +857,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-12T08:27:12Z
-          source_ref: 5c0d2d7ab206fe871e4958186cb80d2c9c5b5118
+          reviewed_at: 2026-12-13T14:48:00Z
+          source_ref: 836bc2cba24f37e86f39d8b55b5bd38c878b0a06
           source_repo: synopackageland/syno-pkg-land-connect
   - category: network
     order: 21
