@@ -8,7 +8,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-reclaim
-      release: v0.1.1-1678
+      release: v0.1.1-1679
       access: public
     metadata:
       guides:
@@ -49,6 +49,25 @@ packages:
         it: "Pulizia dello spazio per NAS Synology con volumi Btrfs ed ext4. Analizza un volume o le cartelle scelte per vedere cosa occupa davvero spazio: cartelle condivise, dati dei pacchetti, cestini, snapshot e partizione di sistema. Reclaim mostra quanto libererebbe davvero un'eliminazione, compreso lo spazio ancora trattenuto da snapshot o copie condivise, e segue l'andamento dell'utilizzo. Sui volumi Btrfs, la pagina Duplicati trova cartelle identiche e file grandi duplicati, conserva una copia di ciascuno, spiega quale resta e mostra quanto spazio libera rimuovere il resto. La pulizia segue un piano verificato, controllato di nuovo subito prima dell'esecuzione, e sposta gli elementi nel Cestino della cartella condivisa così da poterli ripristinare. È richiesto l’accesso come amministratore DSM; approva le attività di sistema prima di usare le funzioni che ne dipendono"
       changelog:
         releases:
+          0.1.1-1679:
+            de:
+              - "Die Duplikatanalyse liest weniger Metadaten. Der standardmäßige sanfte Modus wartet bei hoher Datenträgerlast und zeigt die verstrichene Zeit an"
+            en:
+              - "Duplicate analysis reads less metadata. The default Gentle mode yields on busy disks and shows elapsed time"
+            es:
+              - "El análisis de duplicados lee menos metadatos. El modo Suave espera cuando los discos están ocupados y muestra el tiempo transcurrido"
+            fr:
+              - "L’analyse des doublons lit moins de métadonnées. Le mode Doux attend quand les disques sont occupés et affiche le temps écoulé"
+            it:
+              - "L’analisi dei duplicati legge meno metadati. La modalità Leggera attende quando i dischi sono occupati e mostra il tempo trascorso"
+            ja:
+              - "重複分析で読み取るメタデータを削減。既定の穏やかモードはディスクの混雑時に待機し、経過時間を表示"
+            ko:
+              - "중복 분석에서 읽는 메타데이터를 줄임. 기본 부드럽게 모드는 디스크가 바쁘면 대기하며 경과 시간을 표시"
+            zh-CN:
+              - "重复内容分析读取更少的元数据。默认的温和模式会在磁盘忙碌时等待，并显示已用时间"
+            zh-TW:
+              - "重複內容分析讀取更少的中繼資料。預設的溫和模式會在磁碟忙碌時等待，並顯示經過時間"
           0.1.1-1678:
             de:
               - "Wenn mehrere Gruppen eine behaltene Kopie entfernen würden, nennt der Dialog „Kann nicht starten“ sie alle auf einmal, sodass ein Klick sie gemeinsam aus der Liste entfernt"
@@ -199,15 +218,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/04-phone-duplicates-folders-1675-en.png
     pins:
       - package: SynoReclaim
-        version: 0.1.1-1678
+        version: 0.1.1-1679
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 8783716ccca5c2f77fda6bc1b51add0f75c4a4e3edc4ecd459de12f656732dcc
-        md5: 0c0a4cbb2ba5a61b1f343e1701f621e2
-        size: 16986624
+        sha256: 7b11eb34f76c865b18141b640c7d550ffeb7e98be0cad744480b4ed5310049d5
+        md5: 181ddc6caaa45c308b49484606b49d1c
+        size: 17069568
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -224,19 +243,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T15:59:27Z
-          source_ref: 07d1856f48723950a26ccc5e46433bd95671822d
+          reviewed_at: 2026-12-14T10:45:08Z
+          source_ref: dd3fb5338f0df9debc33f758d728dee0b086769f
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1678
+        version: 0.1.1-1679
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 322cc8cd1eff8b91b97fbebc2cc08f9d88696a140d096e2afba827fcd9e3bac2
-        md5: cfff2131da5698ead13b801ffcc2cf9d
-        size: 17868800
+        sha256: bb59b947f9795d07aec6d0a5bf68984288b00883d8ea6e6f66171053d40199cf
+        md5: bde58253ff27d9c23488f62fb0d39208
+        size: 17973760
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -253,11 +272,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T15:59:27Z
-          source_ref: 07d1856f48723950a26ccc5e46433bd95671822d
+          reviewed_at: 2026-12-14T10:45:08Z
+          source_ref: dd3fb5338f0df9debc33f758d728dee0b086769f
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1678
+        version: 0.1.1-1679
         arch:
           - apollolake
           - avoton
@@ -286,9 +305,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 6e989786f811aaf3fc5d8909b0f7972fc8d3b5f4ae8e414e3d6210cba169a434
-        md5: 7902e504f95d23b02927b9693e8eac9c
-        size: 18242560
+        sha256: e76f6a49e6503b50ef26fb7e5c45a64e898fab9fc6cfdddc1674803906628963
+        md5: 9f99a86f1f1dd8adab80a9c69aeba360
+        size: 18323968
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -305,8 +324,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-11-18T15:59:27Z
-          source_ref: 07d1856f48723950a26ccc5e46433bd95671822d
+          reviewed_at: 2026-12-14T10:45:08Z
+          source_ref: dd3fb5338f0df9debc33f758d728dee0b086769f
           source_repo: synopackageland/syno-pkg-land-reclaim
   - recommended: true
     category: network
