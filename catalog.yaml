@@ -894,7 +894,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: mobile-v0.1.0-0003
+      release: mobile-v0.1.0-0004
       access: public
     metadata:
       maintainer: Syno Package Land
@@ -924,6 +924,25 @@ packages:
         ko: "작은 화면에 맞춘 레이아웃으로 휴대폰에서 DSM 데스크톱을 사용하세요. 제어판, File Station, 스토리지 관리자 등 DSM 앱이 화면에 맞게 표시됩니다. 휴대폰에서 /m을 열거나 QR 코드를 스캔하거나 홈 화면에 추가하세요. DSM 7.2 이상이 필요합니다"
       changelog:
         releases:
+          0.1.0-0004:
+            en:
+              - "The Add to Home Screen card on /m says Syno DSM instead of Package Land, and an icon added on an iPhone is named Syno DSM"
+            zh-TW:
+              - "/m 的「加入主畫面」卡片改為顯示 Syno DSM，不再顯示 Package Land；在 iPhone 加入的圖示也會命名為 Syno DSM"
+            zh-CN:
+              - "/m 的“添加到主屏幕”卡片改为显示 Syno DSM，不再显示 Package Land；在 iPhone 上添加的图标也会命名为 Syno DSM"
+            de:
+              - "Die Karte „Zum Home-Bildschirm“ auf /m nennt jetzt Syno DSM statt Package Land, und ein auf dem iPhone hinzugefügtes Symbol heißt Syno DSM"
+            fr:
+              - "La carte « Ajouter à l’écran d’accueil » de /m affiche Syno DSM au lieu de Package Land, et une icône ajoutée sur un iPhone s’appelle Syno DSM"
+            es:
+              - "La tarjeta «Añadir a pantalla de inicio» de /m muestra Syno DSM en lugar de Package Land, y el icono añadido en un iPhone se llama Syno DSM"
+            it:
+              - "La scheda «Aggiungi alla schermata Home» di /m mostra Syno DSM invece di Package Land, e l’icona aggiunta su un iPhone si chiama Syno DSM"
+            ja:
+              - "/m の「ホーム画面に追加」カードの表示が Package Land から Syno DSM になり、iPhone で追加したアイコンの名前も Syno DSM になります"
+            ko:
+              - "/m의 '홈 화면에 추가' 카드에 Package Land 대신 Syno DSM이 표시되고, iPhone에서 추가한 아이콘의 이름도 Syno DSM이 됩니다"
           0.1.0-0003:
             en:
               - "New name: Syno DSM Mobile"
@@ -999,15 +1018,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-phone-nas-status-0182-en.png
     pins:
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0003
+        version: 0.1.0-0004
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 3a3d4af99acd762255353050f0a45b8e1fe49d3d83716819d2941bd0e670eb9e
-        md5: 4d601557087d66299a2a8b47ed8a7fbc
-        size: 6039552
+        sha256: b0424569a094a3f159b5b2fc9df27a97d992de61ec776b582c59d7522c3fa693
+        md5: 4fcfa29d43fab6ad3f8ee0b910008b6f
+        size: 6038016
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1023,19 +1042,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T09:56:59Z
-          source_ref: e984eeedf198306fbeb2587bf2a71a83857e80f6
+          reviewed_at: 2026-12-14T10:25:50Z
+          source_ref: ae6e47bec455c8967a3fe134738d500d3ce45fac
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0003
+        version: 0.1.0-0004
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: b886806e6fc268f7398f527e9a9153d59fd7897cdbc04af1c29d1b5311bf364e
-        md5: 171b078ead70c14bfea6f6dc71121318
-        size: 6261760
+        sha256: 2e5ef119e2d549b3eec88b3a529019a77154c43281731bc5245528460fd4e40c
+        md5: ed7a9ff630373a7f8b126d6b1020a303
+        size: 6260736
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1051,11 +1070,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T09:56:59Z
-          source_ref: e984eeedf198306fbeb2587bf2a71a83857e80f6
+          reviewed_at: 2026-12-14T10:25:51Z
+          source_ref: ae6e47bec455c8967a3fe134738d500d3ce45fac
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0003
+        version: 0.1.0-0004
         arch:
           - apollolake
           - avoton
@@ -1084,9 +1103,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 2cf96ff696ea7b83734e7f4ac8870a0657af4851a72c58c7696a44bcab4ab666
-        md5: 907751496218056e379a36fdb28e268c
-        size: 6383616
+        sha256: 7fcd1186b0ee494aa7a5a9b5dba0a33024180326418260cdafe7886a54b67bf1
+        md5: 46ffa3a1719dcbe83df3811a12c75636
+        size: 6382080
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1102,8 +1121,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T09:56:59Z
-          source_ref: e984eeedf198306fbeb2587bf2a71a83857e80f6
+          reviewed_at: 2026-12-14T10:25:52Z
+          source_ref: ae6e47bec455c8967a3fe134738d500d3ce45fac
           source_repo: synopackageland/syno-pkg-land-connect
   - recommended: true
     category: files
