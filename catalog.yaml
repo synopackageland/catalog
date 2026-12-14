@@ -2314,6 +2314,7 @@ packages:
           conflicts: []
           shared_folders: []
           signed: false
+          ctl: true
         review:
           type: reviewed
           reviewer: synopackageland
