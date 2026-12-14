@@ -671,40 +671,40 @@ packages:
           0.1.0-0194:
             en:
               - "Connect keeps serving DSM and native app paths after local HTTPS certificate renewal or replacement, including self-signed and private-CA certificates. Existing own domains recover on upgrade"
-              - "Connect now supports DSM 7.1.1 and later; the phone page and connection guide move to Syno Connect Mobile for DSM 7.2 and later"
-              - "Install Syno Connect Mobile to use /m. Remove the old Home Screen icon and add /m again. You may need to add your NAS devices again"
+              - "Connect now supports DSM 7.1.1 and later; the phone page and connection guide move to Syno DSM Mobile for DSM 7.2 and later"
+              - "Install Syno DSM Mobile to use /m. Remove the old Home Screen icon and add /m again. You may need to add your NAS devices again"
             zh-TW:
               - "DSM 本機 HTTPS 憑證續期或更換後，Connect 仍可提供 DSM 與原生 App 網址，包含自簽和私有 CA 憑證。既有自有網域會在升級時自動恢復"
-              - "Connect 支援 DSM 7.1.1 以上；手機頁面與連線說明移至 Syno Connect Mobile，需要 DSM 7.2 以上"
-              - "安裝 Syno Connect Mobile 後即可使用 /m。請刪除舊的主畫面圖示，再從 /m 加入主畫面。可能需要重新新增 NAS 清單中的裝置"
+              - "Connect 支援 DSM 7.1.1 以上；手機頁面與連線說明移至 Syno DSM Mobile，需要 DSM 7.2 以上"
+              - "安裝 Syno DSM Mobile 後即可使用 /m。請刪除舊的主畫面圖示，再從 /m 加入主畫面。可能需要重新新增 NAS 清單中的裝置"
             zh-CN:
               - "DSM 本地 HTTPS 证书续期或更换后，Connect 仍可提供 DSM 和原生应用地址，包括自签名和私有 CA 证书。已有自有域名会在升级时自动恢复"
-              - "Connect 支持 DSM 7.1.1 及更高版本；手机页面和连接说明移至 Syno Connect Mobile，需要 DSM 7.2 或更高版本"
-              - "安装 Syno Connect Mobile 后即可使用 /m。请删除旧的主屏幕图标，再从 /m 添加到主屏幕。可能需要重新添加 NAS 设备"
+              - "Connect 支持 DSM 7.1.1 及更高版本；手机页面和连接说明移至 Syno DSM Mobile，需要 DSM 7.2 或更高版本"
+              - "安装 Syno DSM Mobile 后即可使用 /m。请删除旧的主屏幕图标，再从 /m 添加到主屏幕。可能需要重新添加 NAS 设备"
             de:
               - "Nach Erneuerung oder Austausch des lokalen HTTPS-Zertifikats bleiben DSM und native Apps erreichbar, auch mit selbst signierten oder privaten CA-Zertifikaten. Eigene Domains werden beim Aktualisieren wiederhergestellt"
-              - "Connect unterstützt DSM ab 7.1.1. Die mobile Seite und die Verbindungsanleitung stehen in Syno Connect Mobile ab DSM 7.2 zur Verfügung"
-              - "Installieren Sie Syno Connect Mobile für /m. Entfernen Sie das alte Startbildschirm-Symbol und fügen Sie /m erneut hinzu. Ihre NAS-Geräte müssen Sie eventuell neu hinzufügen"
+              - "Connect unterstützt DSM ab 7.1.1. Die mobile Seite und die Verbindungsanleitung stehen in Syno DSM Mobile ab DSM 7.2 zur Verfügung"
+              - "Installieren Sie Syno DSM Mobile für /m. Entfernen Sie das alte Startbildschirm-Symbol und fügen Sie /m erneut hinzu. Ihre NAS-Geräte müssen Sie eventuell neu hinzufügen"
             fr:
               - "DSM et ses applications natives restent accessibles après le renouvellement ou le remplacement du certificat HTTPS local, y compris les certificats autosignés ou émis par une autorité privée. Les domaines personnels sont rétablis à la mise à jour"
-              - "Connect prend en charge DSM 7.1.1 et ultérieur. La page mobile et le guide de connexion passent dans Syno Connect Mobile pour DSM 7.2 et ultérieur"
-              - "Installez Syno Connect Mobile pour utiliser /m. Supprimez l’ancienne icône et ajoutez /m à l’écran d’accueil. Vous devrez peut-être ajouter à nouveau vos NAS"
+              - "Connect prend en charge DSM 7.1.1 et ultérieur. La page mobile et le guide de connexion passent dans Syno DSM Mobile pour DSM 7.2 et ultérieur"
+              - "Installez Syno DSM Mobile pour utiliser /m. Supprimez l’ancienne icône et ajoutez /m à l’écran d’accueil. Vous devrez peut-être ajouter à nouveau vos NAS"
             es:
               - "DSM y sus aplicaciones nativas siguen accesibles al renovar o reemplazar el certificado HTTPS local, incluidos los certificados autofirmados y los de una CA privada. Los dominios propios se recuperan al actualizar"
-              - "Connect admite DSM 7.1.1 y posteriores. La página móvil y la guía de conexión pasan a Syno Connect Mobile para DSM 7.2 y posteriores"
-              - "Instala Syno Connect Mobile para usar /m. Elimina el icono anterior y vuelve a añadir /m a la pantalla de inicio. Puede que tengas que volver a añadir tus NAS"
+              - "Connect admite DSM 7.1.1 y posteriores. La página móvil y la guía de conexión pasan a Syno DSM Mobile para DSM 7.2 y posteriores"
+              - "Instala Syno DSM Mobile para usar /m. Elimina el icono anterior y vuelve a añadir /m a la pantalla de inicio. Puede que tengas que volver a añadir tus NAS"
             it:
               - "DSM e le app native restano accessibili dopo il rinnovo o la sostituzione del certificato HTTPS locale, anche con certificati autofirmati o di una CA privata. I domini personalizzati vengono ripristinati durante l’aggiornamento"
-              - "Connect supporta DSM 7.1.1 e versioni successive. La pagina mobile e le istruzioni di connessione passano a Syno Connect Mobile per DSM 7.2 e successivi"
-              - "Installa Syno Connect Mobile per usare /m. Elimina la vecchia icona e aggiungi di nuovo /m alla schermata Home. Potrebbe essere necessario aggiungere nuovamente i NAS"
+              - "Connect supporta DSM 7.1.1 e versioni successive. La pagina mobile e le istruzioni di connessione passano a Syno DSM Mobile per DSM 7.2 e successivi"
+              - "Installa Syno DSM Mobile per usare /m. Elimina la vecchia icona e aggiungi di nuovo /m alla schermata Home. Potrebbe essere necessario aggiungere nuovamente i NAS"
             ja:
               - "自己署名またはプライベート CA の証明書を含め、ローカル HTTPS 証明書を更新・交換した後も DSM と純正アプリの URL を使用できます。既存の独自ドメインはアップグレード時に自動復旧します"
-              - "Connect は DSM 7.1.1 以降に対応しました。スマートフォン用ページと接続手順は DSM 7.2 以降向けの Syno Connect Mobile に移りました"
-              - "Syno Connect Mobile をインストールして /m を開き、以前のホーム画面アイコンを削除して /m を追加し直してください。NAS の再登録が必要な場合があります"
+              - "Connect は DSM 7.1.1 以降に対応しました。スマートフォン用ページと接続手順は DSM 7.2 以降向けの Syno DSM Mobile に移りました"
+              - "Syno DSM Mobile をインストールして /m を開き、以前のホーム画面アイコンを削除して /m を追加し直してください。NAS の再登録が必要な場合があります"
             ko:
               - "자체 서명 또는 사설 CA 인증서를 포함해 로컬 HTTPS 인증서를 갱신하거나 교체한 뒤에도 DSM과 기본 앱 주소가 작동합니다. 기존 사용자 도메인은 업그레이드 시 자동 복구됩니다"
-              - "Connect는 DSM 7.1.1 이상을 지원합니다. 휴대폰 페이지와 연결 안내는 DSM 7.2 이상용 Syno Connect Mobile로 이동했습니다"
-              - "Syno Connect Mobile을 설치해 /m을 사용하세요. 이전 홈 화면 아이콘을 삭제하고 /m을 다시 추가하세요. NAS 장치를 다시 추가해야 할 수 있습니다"
+              - "Connect는 DSM 7.1.1 이상을 지원합니다. 휴대폰 페이지와 연결 안내는 DSM 7.2 이상용 Syno DSM Mobile로 이동했습니다"
+              - "Syno DSM Mobile을 설치해 /m을 사용하세요. 이전 홈 화면 아이콘을 삭제하고 /m을 다시 추가하세요. NAS 장치를 다시 추가해야 할 수 있습니다"
         unrecorded:
           - en:
               - "0.1.0-0190 to 0.1.0-0193: large browser uploads through Cloudflare, an optional switch to the local network, and phone page improvements"
@@ -894,7 +894,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: mobile-v0.1.0-0002
+      release: mobile-v0.1.0-0003
       access: public
     metadata:
       maintainer: Syno Package Land
@@ -903,65 +903,93 @@ packages:
       homepage: https://synopkgland.com/
       source_url: https://github.com/synopackageland/syno-pkg-land-connect
       description:
-        en: "Open your NAS in a phone browser and add it to the Home Screen"
-        zh-TW: "在手機瀏覽器開啟 NAS 並加入主畫面"
-        zh-CN: "在手机浏览器中打开 NAS 并添加到主屏幕"
-        de: "NAS im Handy-Browser öffnen und zum Startbildschirm hinzufügen"
-        fr: "Ouvrez votre NAS dans le navigateur mobile et ajoutez-le à l’écran d’accueil"
-        es: "Abre el NAS en el navegador del teléfono y añádelo a la pantalla de inicio"
-        it: "Apri il NAS nel browser del telefono e aggiungilo alla schermata Home"
-        ja: "スマートフォンのブラウザで NAS を開いてホーム画面に追加できます"
-        ko: "휴대폰 브라우저에서 NAS를 열고 홈 화면에 추가"
+        en: "Use DSM's own desktop on your phone, in a layout made for small screens"
+        zh-TW: "在手機上使用 DSM 原生桌面，版面專為小螢幕設計"
+        zh-CN: "在手机上使用 DSM 原生桌面，界面专为小屏幕设计"
+        de: "Den DSM-Desktop auf dem Handy nutzen, mit einem Layout für kleine Bildschirme"
+        fr: "Utilisez le bureau DSM sur votre téléphone, avec une mise en page adaptée aux petits écrans"
+        es: "Usa el escritorio de DSM en el teléfono, con un diseño pensado para pantallas pequeñas"
+        it: "Usa il desktop di DSM sul telefono, con un layout pensato per schermi piccoli"
+        ja: "DSM のデスクトップを、小さな画面向けのレイアウトでスマートフォンから使えます"
+        ko: "작은 화면에 맞춘 레이아웃으로 휴대폰에서 DSM 데스크톱을 사용하세요"
       long_description:
-        en: "On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
-        zh-TW: "在 DSM 7.2 以上使用手機開啟 /m、掃描 QR Code 或加入主畫面。如已使用 Connect，請先升級 Connect 再安裝 Mobile"
-        zh-CN: "在 DSM 7.2 及更高版本上用手机打开 /m、扫描二维码或添加到主屏幕。如已使用 Connect，请先升级 Connect 再安装 Mobile"
-        de: "Unter DSM ab 7.2 öffnen Sie /m am Handy, scannen den QR-Code oder fügen die Seite zum Startbildschirm hinzu. Aktualisieren Sie ein vorhandenes Connect vor der Installation von Mobile"
-        fr: "Sous DSM 7.2 ou ultérieur, ouvrez /m sur votre téléphone, scannez le code QR ou ajoutez la page à l’écran d’accueil. Si vous utilisez Connect, mettez-le à jour avant d’installer Mobile"
-        es: "Con DSM 7.2 o posterior, abre /m en el teléfono, escanea el código QR o añade la página a la pantalla de inicio. Si usas Connect, actualízalo antes de instalar Mobile"
-        it: "Su DSM 7.2 o successivo apri /m sul telefono, scansiona il codice QR o aggiungi la pagina alla schermata Home. Se usi Connect, aggiornalo prima di installare Mobile"
-        ja: "DSM 7.2 以降でスマートフォンから /m を開くか、QR コードを読み取ってホーム画面に追加できます。Connect をお使いの場合は、Mobile のインストール前に Connect を更新してください"
-        ko: "DSM 7.2 이상에서 휴대폰으로 /m을 열거나 QR 코드를 스캔하고 홈 화면에 추가할 수 있습니다. Connect 사용자는 Mobile을 설치하기 전에 Connect를 업데이트하세요"
+        en: "Use DSM's own desktop from your phone, in a layout made for small screens: Control Panel, File Station, Storage Manager and your other DSM Apps fit the screen. Open /m on your phone, scan the QR code or add it to the Home Screen. Requires DSM 7.2 or later"
+        zh-TW: "在手機上使用 DSM 原生桌面，版面專為小螢幕調整：控制台、File Station、儲存空間管理員等 DSM App 都能完整顯示。用手機開啟 /m、掃描 QR Code 或加入主畫面即可使用。需要 DSM 7.2 以上版本"
+        zh-CN: "在手机上使用 DSM 原生桌面，界面专为小屏幕调整：控制面板、File Station、存储管理器等 DSM 应用都能完整显示。用手机打开 /m、扫描二维码或添加到主屏幕即可使用。需要 DSM 7.2 或更高版本"
+        de: "Nutzen Sie den DSM-Desktop auf dem Handy, mit einem Layout für kleine Bildschirme: Systemsteuerung, File Station, Speicher-Manager und Ihre anderen DSM-Apps passen auf den Bildschirm. Öffnen Sie /m am Handy, scannen Sie den QR-Code oder fügen Sie die Seite zum Startbildschirm hinzu. Erfordert DSM 7.2 oder höher"
+        fr: "Utilisez le bureau DSM depuis votre téléphone, avec une mise en page adaptée aux petits écrans : Panneau de configuration, File Station, Gestionnaire de stockage et vos autres applications DSM s’adaptent à l’écran. Ouvrez /m sur votre téléphone, scannez le code QR ou ajoutez la page à l’écran d’accueil. Nécessite DSM 7.2 ou ultérieur"
+        es: "Usa el escritorio de DSM desde el teléfono, con un diseño pensado para pantallas pequeñas: Panel de control, File Station, Administrador de almacenamiento y tus otras aplicaciones de DSM se ajustan a la pantalla. Abre /m en el teléfono, escanea el código QR o añade la página a la pantalla de inicio. Requiere DSM 7.2 o posterior"
+        it: "Usa il desktop di DSM dal telefono, con un layout pensato per schermi piccoli: Pannello di controllo, File Station, Gestione archiviazione e le altre app di DSM si adattano allo schermo. Apri /m sul telefono, scansiona il codice QR o aggiungi la pagina alla schermata Home. Richiede DSM 7.2 o successivo"
+        ja: "DSM のデスクトップを、小さな画面向けのレイアウトでスマートフォンから使えます。コントロールパネル、File Station、ストレージマネージャなどの DSM アプリが画面に収まります。スマートフォンで /m を開くか、QR コードを読み取るか、ホーム画面に追加してください。DSM 7.2 以降が必要です"
+        ko: "작은 화면에 맞춘 레이아웃으로 휴대폰에서 DSM 데스크톱을 사용하세요. 제어판, File Station, 스토리지 관리자 등 DSM 앱이 화면에 맞게 표시됩니다. 휴대폰에서 /m을 열거나 QR 코드를 스캔하거나 홈 화면에 추가하세요. DSM 7.2 이상이 필요합니다"
       changelog:
         releases:
+          0.1.0-0003:
+            en:
+              - "New name: Syno DSM Mobile"
+              - "DSM's own form fields fit a phone: text boxes show their whole value, number boxes are compact under their label, and a menu keeps its button on the same line, such as the firewall profile and Edit Rules"
+            zh-TW:
+              - "新名稱：Syno DSM Mobile"
+              - "DSM 原生表單欄位符合手機版面：文字欄位完整顯示內容，數字欄位在標籤下方精簡顯示，下拉選單與旁邊的按鈕保持同一行，例如防火牆設定檔與「編輯規則」"
+            zh-CN:
+              - "新名称：Syno DSM Mobile"
+              - "DSM 原生表单字段适配手机界面：文本框完整显示内容，数字框在标签下方紧凑显示，下拉菜单与旁边的按钮保持在同一行，例如防火墙配置文件与“编辑规则”"
+            de:
+              - "Neuer Name: Syno DSM Mobile"
+              - "DSM-Formularfelder passen auf das Handy: Textfelder zeigen ihren ganzen Wert, Zahlenfelder sind kompakt unter ihrer Beschriftung, und ein Menü behält seine Schaltfläche in derselben Zeile, etwa beim Firewall-Profil und „Regeln bearbeiten“"
+            fr:
+              - "Nouveau nom : Syno DSM Mobile"
+              - "Les champs de formulaire de DSM s’adaptent au téléphone : les zones de texte affichent toute leur valeur, les champs numériques sont compacts sous leur libellé, et un menu garde son bouton sur la même ligne, comme le profil de pare-feu et « Modifier les règles »"
+            es:
+              - "Nuevo nombre: Syno DSM Mobile"
+              - "Los campos de formulario de DSM se ajustan al teléfono: los cuadros de texto muestran todo su valor, los campos numéricos son compactos bajo su etiqueta y un menú mantiene su botón en la misma línea, como el perfil del cortafuegos y «Editar reglas»"
+            it:
+              - "Nuovo nome: Syno DSM Mobile"
+              - "I campi dei moduli di DSM si adattano al telefono: le caselle di testo mostrano tutto il valore, i campi numerici sono compatti sotto l’etichetta e un menu tiene il suo pulsante sulla stessa riga, come il profilo firewall e «Modifica regole»"
+            ja:
+              - "新しい名前：Syno DSM Mobile"
+              - "DSM のフォーム項目がスマートフォンに収まります。テキストボックスは値全体を表示し、数値ボックスはラベルの下にコンパクトに並び、メニューとその横のボタンは同じ行に収まります（ファイアウォールプロファイルと「ルールの編集」など）"
+            ko:
+              - "새 이름: Syno DSM Mobile"
+              - "DSM 양식 필드가 휴대폰에 맞게 표시됩니다. 텍스트 상자는 값 전체를 보여 주고, 숫자 상자는 레이블 아래에 간결하게 표시되며, 메뉴와 옆의 버튼이 같은 줄에 유지됩니다(방화벽 프로필과 '규칙 편집' 등)"
           0.1.0-0002:
             en:
-              - "New app icon that matches Syno Connect Center"
+              - "New app icon"
             zh-TW:
-              - "全新 App 圖示，與 Syno Connect Center 風格一致"
+              - "全新 App 圖示"
             zh-CN:
-              - "全新应用图标，与 Syno Connect Center 风格一致"
+              - "全新应用图标"
             de:
-              - "Neues App-Symbol passend zu Syno Connect Center"
+              - "Neues App-Symbol"
             fr:
-              - "Nouvelle icône assortie à Syno Connect Center"
-            ja:
-              - "Syno Connect Center とそろえた新しいアプリアイコン"
-            ko:
-              - "Syno Connect Center와 어울리는 새 앱 아이콘"
+              - "Nouvelle icône"
             es:
-              - "Nuevo icono a juego con Syno Connect Center"
+              - "Nuevo icono"
             it:
-              - "Nuova icona coordinata con Syno Connect Center"
+              - "Nuova icona"
+            ja:
+              - "新しいアプリアイコン"
+            ko:
+              - "새 앱 아이콘"
           0.1.0-0001:
             en:
-              - "On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
+              - "First release for DSM 7.2 and later: open /m on your phone, scan the QR code or add it to the Home Screen"
             zh-TW:
-              - "在 DSM 7.2 以上使用手機開啟 /m、掃描 QR Code 或加入主畫面。如已使用 Connect，請先升級 Connect 再安裝 Mobile"
+              - "首次發布，支援 DSM 7.2 以上：用手機開啟 /m、掃描 QR Code 或加入主畫面"
             zh-CN:
-              - "在 DSM 7.2 及更高版本上用手机打开 /m、扫描二维码或添加到主屏幕。如已使用 Connect，请先升级 Connect 再安装 Mobile"
+              - "首次发布，支持 DSM 7.2 及更高版本：用手机打开 /m、扫描二维码或添加到主屏幕"
             de:
-              - "Unter DSM ab 7.2 öffnen Sie /m am Handy, scannen den QR-Code oder fügen die Seite zum Startbildschirm hinzu. Aktualisieren Sie ein vorhandenes Connect vor der Installation von Mobile"
+              - "Erste Version für DSM ab 7.2: /m am Handy öffnen, den QR-Code scannen oder zum Startbildschirm hinzufügen"
             fr:
-              - "Sous DSM 7.2 ou ultérieur, ouvrez /m sur votre téléphone, scannez le code QR ou ajoutez la page à l’écran d’accueil. Si vous utilisez Connect, mettez-le à jour avant d’installer Mobile"
+              - "Première version pour DSM 7.2 et ultérieur : ouvrez /m sur votre téléphone, scannez le code QR ou ajoutez-le à l’écran d’accueil"
             es:
-              - "Con DSM 7.2 o posterior, abre /m en el teléfono, escanea el código QR o añade la página a la pantalla de inicio. Si usas Connect, actualízalo antes de instalar Mobile"
+              - "Primera versión para DSM 7.2 y posteriores: abre /m en el teléfono, escanea el código QR o añádelo a la pantalla de inicio"
             it:
-              - "Su DSM 7.2 o successivo apri /m sul telefono, scansiona il codice QR o aggiungi la pagina alla schermata Home. Se usi Connect, aggiornalo prima di installare Mobile"
+              - "Prima versione per DSM 7.2 e successivi: apri /m sul telefono, scansiona il codice QR o aggiungilo alla schermata Home"
             ja:
-              - "DSM 7.2 以降でスマートフォンから /m を開くか、QR コードを読み取ってホーム画面に追加できます。Connect をお使いの場合は、Mobile のインストール前に Connect を更新してください"
+              - "DSM 7.2 以降向けの最初のリリース：スマートフォンで /m を開くか、QR コードを読み取るか、ホーム画面に追加できます"
             ko:
-              - "DSM 7.2 이상에서 휴대폰으로 /m을 열거나 QR 코드를 스캔하고 홈 화면에 추가할 수 있습니다. Connect 사용자는 Mobile을 설치하기 전에 Connect를 업데이트하세요"
+              - "DSM 7.2 이상을 위한 첫 릴리스: 휴대폰에서 /m을 열거나 QR 코드를 스캔하거나 홈 화면에 추가하세요"
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnectMobile/01-connect-guide-0001-en.png
       screenshots_mobile:
@@ -971,15 +999,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-phone-nas-status-0182-en.png
     pins:
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0002
+        version: 0.1.0-0003
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: fdfaf530730a0475fba70190e205c6e6e0ac4a27cc4d7c930817b08e6e6e40d1
-        md5: f1d0bf508833aba3e9f3222d37a6e035
-        size: 5814272
+        sha256: 3a3d4af99acd762255353050f0a45b8e1fe49d3d83716819d2941bd0e670eb9e
+        md5: 4d601557087d66299a2a8b47ed8a7fbc
+        size: 6039552
         facts:
           built_with: sdk
           sdk_backend: go
@@ -995,19 +1023,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T08:49:21Z
-          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
+          reviewed_at: 2026-12-14T09:56:59Z
+          source_ref: e984eeedf198306fbeb2587bf2a71a83857e80f6
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0002
+        version: 0.1.0-0003
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 64739f331546f4356861e9a33a0182ead632e047123dc1b3f3b613cbf19ff682
-        md5: 053912ac61d57e09db61be625bfb1339
-        size: 5992448
+        sha256: b886806e6fc268f7398f527e9a9153d59fd7897cdbc04af1c29d1b5311bf364e
+        md5: 171b078ead70c14bfea6f6dc71121318
+        size: 6261760
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1023,11 +1051,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T08:49:21Z
-          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
+          reviewed_at: 2026-12-14T09:56:59Z
+          source_ref: e984eeedf198306fbeb2587bf2a71a83857e80f6
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0002
+        version: 0.1.0-0003
         arch:
           - apollolake
           - avoton
@@ -1056,9 +1084,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 30649aba1055c5f086409d3e7b5edb68757d77fb3daf3a68e80884c63d907ac9
-        md5: 5dfd2b653b7f4b11e696c20f6efec72f
-        size: 6124032
+        sha256: 2cf96ff696ea7b83734e7f4ac8870a0657af4851a72c58c7696a44bcab4ab666
+        md5: 907751496218056e379a36fdb28e268c
+        size: 6383616
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1074,8 +1102,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T08:49:21Z
-          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
+          reviewed_at: 2026-12-14T09:56:59Z
+          source_ref: e984eeedf198306fbeb2587bf2a71a83857e80f6
           source_repo: synopackageland/syno-pkg-land-connect
   - recommended: true
     category: files
