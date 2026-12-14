@@ -2314,6 +2314,7 @@ packages:
           conflicts: []
           shared_folders: []
           signed: false
+          ctl: true
         review:
           type: reviewed
           reviewer: synopackageland
@@ -3338,6 +3339,7 @@ packages:
           shared_folders:
             - "{{consume}}"
           signed: false
+          ctl: true
         review:
           type: reviewed
           reviewer: synopackageland
@@ -4789,6 +4791,20 @@ packages:
         sha256: 081f33b102c3abef376da46715acb707a619e64a99b055fc32ec2ee5c1e73a3c
         md5: f9e0ef9c6dd5ee0e7af08d324a793a6e
         size: 31472128
+        facts:
+          built_with: sdk
+          sdk_backend: binary
+          root_access: none
+          runs: container
+          access: admins
+          account: dsm
+          background: yes
+          opens: dsm
+          requires: []
+          conflicts: []
+          shared_folders:
+            - "{{data}}"
+          signed: false
         review:
           type: reviewed
           reviewer: synopackageland
@@ -4805,6 +4821,20 @@ packages:
         sha256: 4e93de1f99dd3cd43a2f529ab2611e4a2ff05bb4fd92ab4b9599af62f07f1812
         md5: 4515785db853c0fe67843586072142c8
         size: 28726784
+        facts:
+          built_with: sdk
+          sdk_backend: binary
+          root_access: none
+          runs: container
+          access: admins
+          account: dsm
+          background: yes
+          opens: dsm
+          requires: []
+          conflicts: []
+          shared_folders:
+            - "{{data}}"
+          signed: false
         review:
           type: reviewed
           reviewer: synopackageland
