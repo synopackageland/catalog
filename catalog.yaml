@@ -315,7 +315,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: v0.1.0-0196
+      release: v0.1.0-0197
       access: public
     metadata:
       guides:
@@ -593,6 +593,34 @@ packages:
           Accedi con un account amministratore DSM
       changelog:
         releases:
+          0.1.0-0197:
+            en:
+              - "App URLs: every row has a selection box (dimmed where an App cannot be picked), rows line up, and opening an App from the DSM menu no longer leaves a blue outline"
+              - "An uninstalled App now leaves App URLs once Syno Connect Center has removed its address. If that fails, the row shows Needs cleanup with a Clear button. Rows left by earlier versions clear after this upgrade"
+            zh-TW:
+              - "App 網址：每一列都有勾選框（無法勾選的 App 會呈現停用），各列對齊，從 DSM 選單開啟 App 後不再留下藍色外框"
+              - "解除安裝的 App 在 Syno Connect Center 移除它的網址後，會從 App 網址清單消失。若移除失敗，該列顯示「需要清理」並提供「清除」按鈕。舊版留下的列會在這次升級後清除"
+            zh-CN:
+              - "App 网址：每一行都有勾选框（无法勾选的 App 显示为停用），各行对齐，从 DSM 菜单打开 App 后不再留下蓝色外框"
+              - "卸载的 App 在 Syno Connect Center 移除其网址后，会从 App 网址列表消失。若移除失败，该行显示“需要清理”并提供“清除”按钮。旧版本留下的行会在本次升级后清除"
+            de:
+              - "App-URLs: Jede Zeile hat ein Auswahlfeld (ausgegraut, wo eine App nicht gewählt werden kann), die Zeilen sind bündig, und nach dem Öffnen einer App aus dem DSM-Menü bleibt kein blauer Rahmen mehr"
+              - "Eine deinstallierte App verschwindet aus den App-URLs, sobald Syno Connect Center ihre Adresse entfernt hat. Schlägt das fehl, zeigt die Zeile „Bereinigung nötig“ mit einer Schaltfläche zum Entfernen. Zeilen aus früheren Versionen verschwinden nach diesem Update"
+            fr:
+              - "URL des apps : chaque ligne a une case de sélection (grisée quand l'app ne peut pas être choisie), les lignes sont alignées et ouvrir une app depuis le menu DSM ne laisse plus de contour bleu"
+              - "Une app désinstallée quitte la liste des URL des apps dès que Syno Connect Center a supprimé son adresse. En cas d'échec, la ligne indique un nettoyage nécessaire avec un bouton Effacer. Les lignes laissées par les versions précédentes disparaissent après cette mise à jour"
+            ja:
+              - "アプリの URL：すべての行に選択ボックスが付き（選択できないアプリは無効表示）、行がそろい、DSM メニューからアプリを開いた後に青い枠が残らなくなりました"
+              - "アンインストールしたアプリは、Syno Connect Center がそのアドレスを削除すると一覧から消えます。削除に失敗した場合は「クリーンアップが必要」と表示され、クリアボタンで消せます。以前のバージョンで残った行はこの更新後に消えます"
+            ko:
+              - "앱 URL: 모든 행에 선택 상자가 있고(선택할 수 없는 앱은 비활성 표시) 행이 정렬되며, DSM 메뉴에서 앱을 연 뒤 파란 테두리가 남지 않습니다"
+              - "제거한 앱은 Syno Connect Center가 주소를 삭제하면 앱 URL 목록에서 사라집니다. 삭제에 실패하면 행에 정리 필요가 표시되고 지우기 버튼이 제공됩니다. 이전 버전에서 남은 행은 이번 업데이트 후 사라집니다"
+            es:
+              - "URL de apps: cada fila tiene una casilla de selección (atenuada si la app no se puede elegir), las filas quedan alineadas y abrir una app desde el menú de DSM ya no deja un contorno azul"
+              - "Una app desinstalada sale de la lista de URL de apps cuando Syno Connect Center quita su dirección. Si falla, la fila indica que necesita limpieza y ofrece el botón Borrar. Las filas que dejaron versiones anteriores desaparecen tras esta actualización"
+            it:
+              - "URL delle app: ogni riga ha una casella di selezione (disattivata se l'app non si può scegliere), le righe sono allineate e aprire un'app dal menu di DSM non lascia più un contorno blu"
+              - "Un'app disinstallata esce dall'elenco degli URL delle app quando Syno Connect Center ha rimosso il suo indirizzo. Se non riesce, la riga indica che serve una pulizia e offre il pulsante Cancella. Le righe lasciate dalle versioni precedenti spariscono dopo questo aggiornamento"
           0.1.0-0196:
             en:
               - "Sign-in checks that use cached keys no longer stall while Cloudflare Access refreshes its keys"
@@ -746,20 +774,20 @@ packages:
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/01-overview-0182-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/03-compare-0182-en.png
-        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-app-urls-0182-en.png
+        - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-app-urls-0197-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/05-settings-0182-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/06-cloudflare-temporary-0193-en.png
     pins:
       - package: SynoPkgConnect
-        version: 0.1.0-0196
+        version: 0.1.0-0197
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 72c1ebc920adac2074e1c44b33045be9d023ad6c456ee807066c966ed865d586
-        md5: 6356c90aab8dcb052800b6cdbc17ab5b
-        size: 16783360
+        sha256: 642daf8d700614ec8eb25b0c33174f060ed6c5aa1bf0bed9810526ed8bbf2cc6
+        md5: 5ded0dd3efa53806f772d34bab4a6909
+        size: 16865280
         facts:
           built_with: sdk
           sdk_backend: go
@@ -776,19 +804,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-13T14:48:00Z
-          source_ref: 836bc2cba24f37e86f39d8b55b5bd38c878b0a06
+          reviewed_at: 2026-12-14T08:49:21Z
+          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0196
+        version: 0.1.0-0197
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 75a68d7cacb5d7fe9d4e61a89c0564fec32fd54387dbc70374e03454f7564c52
-        md5: 4ef0312998b9ee1ef7387035d6ddd135
-        size: 17377280
+        sha256: 0f427172ead61990e22abf258a5be38faf36f23fa7d4fc4e9ba740afb396941e
+        md5: 25b9fda2b89c864c50ce81ec3dfbb705
+        size: 17459200
         facts:
           built_with: sdk
           sdk_backend: go
@@ -805,11 +833,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-13T14:48:00Z
-          source_ref: 836bc2cba24f37e86f39d8b55b5bd38c878b0a06
+          reviewed_at: 2026-12-14T08:49:21Z
+          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0196
+        version: 0.1.0-0197
         arch:
           - apollolake
           - avoton
@@ -838,9 +866,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 0a1d33b934d2e8fd0749c008f9bbb99311d35d70ce018ebc9f59d026d608cfc6
-        md5: 1e14b119db6fceadc5882685123aceef
-        size: 18165760
+        sha256: 5f3cbc5d89fc47ff21602b58ecf49af3e3cd6600ded327d33a34ded9085e439f
+        md5: 8bddebbecf5b92c686a7b195c5807cb4
+        size: 18257920
         facts:
           built_with: sdk
           sdk_backend: go
@@ -857,8 +885,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-13T14:48:00Z
-          source_ref: 836bc2cba24f37e86f39d8b55b5bd38c878b0a06
+          reviewed_at: 2026-12-14T08:49:21Z
+          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
           source_repo: synopackageland/syno-pkg-land-connect
   - category: network
     order: 21
@@ -866,7 +894,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: mobile-v0.1.0-0001
+      release: mobile-v0.1.0-0002
       access: public
     metadata:
       maintainer: Syno Package Land
@@ -896,6 +924,25 @@ packages:
         ko: "DSM 7.2 이상에서 휴대폰으로 /m을 열거나 QR 코드를 스캔하고 홈 화면에 추가할 수 있습니다. Connect 사용자는 Mobile을 설치하기 전에 Connect를 업데이트하세요"
       changelog:
         releases:
+          0.1.0-0002:
+            en:
+              - "New app icon that matches Syno Connect Center"
+            zh-TW:
+              - "全新 App 圖示，與 Syno Connect Center 風格一致"
+            zh-CN:
+              - "全新应用图标，与 Syno Connect Center 风格一致"
+            de:
+              - "Neues App-Symbol passend zu Syno Connect Center"
+            fr:
+              - "Nouvelle icône assortie à Syno Connect Center"
+            ja:
+              - "Syno Connect Center とそろえた新しいアプリアイコン"
+            ko:
+              - "Syno Connect Center와 어울리는 새 앱 아이콘"
+            es:
+              - "Nuevo icono a juego con Syno Connect Center"
+            it:
+              - "Nuova icona coordinata con Syno Connect Center"
           0.1.0-0001:
             en:
               - "On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
@@ -924,15 +971,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/04-phone-nas-status-0182-en.png
     pins:
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0001
+        version: 0.1.0-0002
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 300e3bb120a4cdba5eb4f5821520e7495833992a86969847d38e2ff3e40f9532
-        md5: dc9bd30e4e704db8999c0dd15f65af8d
-        size: 5676544
+        sha256: fdfaf530730a0475fba70190e205c6e6e0ac4a27cc4d7c930817b08e6e6e40d1
+        md5: f1d0bf508833aba3e9f3222d37a6e035
+        size: 5814272
         facts:
           built_with: sdk
           sdk_backend: go
@@ -948,19 +995,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-06T10:58:12Z
-          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          reviewed_at: 2026-12-14T08:49:21Z
+          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0001
+        version: 0.1.0-0002
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 9636de16175d2904463aeb4acc6041ca3e2650f8ee3b5731b4c712e21f90fdd2
-        md5: 0f6d5455442cac0d1825b86f31d639bc
-        size: 5863936
+        sha256: 64739f331546f4356861e9a33a0182ead632e047123dc1b3f3b613cbf19ff682
+        md5: 053912ac61d57e09db61be625bfb1339
+        size: 5992448
         facts:
           built_with: sdk
           sdk_backend: go
@@ -976,11 +1023,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-06T10:58:18Z
-          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          reviewed_at: 2026-12-14T08:49:21Z
+          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnectMobile
-        version: 0.1.0-0001
+        version: 0.1.0-0002
         arch:
           - apollolake
           - avoton
@@ -1009,9 +1056,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 4b237da1422f6f02ebf7b4f7f4d73b204b525fe8963212f7bed75be5c4110df5
-        md5: b3c5de0d98d972ee9ddcab284841d472
-        size: 6009344
+        sha256: 30649aba1055c5f086409d3e7b5edb68757d77fb3daf3a68e80884c63d907ac9
+        md5: 5dfd2b653b7f4b11e696c20f6efec72f
+        size: 6124032
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1027,8 +1074,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-06T10:58:23Z
-          source_ref: ec6c23a9e9b6d087a8702176877eb0cbba7dfc4a
+          reviewed_at: 2026-12-14T08:49:21Z
+          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
           source_repo: synopackageland/syno-pkg-land-connect
   - recommended: true
     category: files
