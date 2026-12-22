@@ -8,7 +8,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-reclaim
-      release: v0.1.1-1679
+      release: v0.1.1-1680
       access: public
     metadata:
       guides:
@@ -49,6 +49,25 @@ packages:
         it: "Pulizia dello spazio per NAS Synology con volumi Btrfs ed ext4. Analizza un volume o le cartelle scelte per vedere cosa occupa davvero spazio: cartelle condivise, dati dei pacchetti, cestini, snapshot e partizione di sistema. Reclaim mostra quanto libererebbe davvero un'eliminazione, compreso lo spazio ancora trattenuto da snapshot o copie condivise, e segue l'andamento dell'utilizzo. Sui volumi Btrfs, la pagina Duplicati trova cartelle identiche e file grandi duplicati, conserva una copia di ciascuno, spiega quale resta e mostra quanto spazio libera rimuovere il resto. La pulizia segue un piano verificato, controllato di nuovo subito prima dell'esecuzione, e sposta gli elementi nel Cestino della cartella condivisa così da poterli ripristinare. È richiesto l’accesso come amministratore DSM; approva le attività di sistema prima di usare le funzioni che ne dipendono"
       changelog:
         releases:
+          0.1.1-1680:
+            de:
+              - "Auf dem Smartphone zeigt jede Seite jetzt ihren eigenen Titel, ihre eigenen Schaltflächen und ihre eigene schwebende Schaltfläche; eine im Hintergrund gehaltene oder von einer Detailseite verdeckte Seite übernimmt nicht mehr die Höhe, die obere Leiste oder die Schaltflächen der aktuellen Seite"
+            en:
+              - "On a phone, each page now shows its own title, buttons and floating button, and a page kept in the background or covered by a detail page no longer takes over the height, top bar or buttons of the page you are on"
+            es:
+              - "En el teléfono, cada página muestra ahora su propio título, sus botones y su botón flotante, y una página que sigue en segundo plano o tapada por una página de detalle ya no ocupa la altura, la barra superior ni los botones de la página que estás viendo"
+            fr:
+              - "Sur téléphone, chaque page affiche désormais son propre titre, ses boutons et son bouton flottant, et une page gardée en arrière-plan ou recouverte par une page de détail ne prend plus la hauteur, la barre supérieure ni les boutons de la page affichée"
+            it:
+              - "Sul telefono ogni pagina mostra ora il proprio titolo, i propri pulsanti e il proprio pulsante flottante, e una pagina tenuta in secondo piano o coperta da una pagina di dettaglio non occupa più l'altezza, la barra superiore né i pulsanti della pagina in uso"
+            ja:
+              - "スマートフォンで、各ページに自分のタイトル、ボタン、フローティングボタンが表示されるようになり、バックグラウンドに残っているページや詳細ページに覆われたページが、表示中のページの高さ、上部バー、ボタンを占有しなくなりました"
+            ko:
+              - "휴대폰에서 각 페이지가 자신의 제목, 버튼, 플로팅 버튼을 표시하며, 백그라운드에 남아 있거나 상세 페이지에 가려진 페이지가 현재 페이지의 높이, 상단 바, 버튼을 차지하지 않습니다"
+            zh-CN:
+              - "在手机上，每个页面现在都显示自己的标题、按钮和悬浮按钮，保留在后台或被详情页覆盖的页面不再占用当前页面的高度、顶部栏或按钮"
+            zh-TW:
+              - "在手機上，每個頁面現在都顯示自己的標題、按鈕和浮動按鈕，留在背景或被詳細頁面蓋住的頁面不再佔用目前頁面的高度、頂端列或按鈕"
           0.1.1-1679:
             de:
               - "Die Duplikatanalyse liest weniger Metadaten. Der standardmäßige sanfte Modus wartet bei hoher Datenträgerlast und zeigt die verstrichene Zeit an"
@@ -182,25 +201,6 @@ packages:
             - "Se adapta mejor al teléfono: las pestañas se desplazan en lugar de cortarse, los valores de la leyenda ya no se recortan, las filas de las listas se alinean, el resumen de duplicados mantiene su ancho con el botón debajo y el botón de estado va en la barra superior"
             it:
             - "Si adatta meglio al telefono: le schede scorrono invece di essere tagliate, i valori della legenda non vengono più troncati, le righe degli elenchi sono allineate, il riepilogo dei duplicati mantiene la larghezza con il pulsante sotto e il pulsante di stato è nella barra in alto"
-          0.1.1-1672:
-            en:
-            - "Internal interface component update; pages look and work the same"
-            zh-TW:
-            - "內部介面元件更新，頁面外觀與操作不變"
-            zh-CN:
-            - "内部界面组件更新，页面外观与操作不变"
-            ja:
-            - "内部の画面コンポーネントを更新（画面の見た目と操作は変わりません）"
-            ko:
-            - "내부 화면 구성 요소 업데이트, 페이지 모양과 동작은 같음"
-            de:
-            - "Interne Aktualisierung der Oberflächenkomponenten; Seiten sehen gleich aus und funktionieren gleich"
-            fr:
-            - "Mise à jour interne des composants de l’interface ; les pages restent identiques"
-            es:
-            - "Actualización interna de los componentes de la interfaz; las páginas se ven y funcionan igual"
-            it:
-            - "Aggiornamento interno dei componenti dell’interfaccia; le pagine restano uguali"
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/01-overview-1675-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/02-explore-1675-en.png
@@ -218,15 +218,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/04-phone-duplicates-folders-1675-en.png
     pins:
       - package: SynoReclaim
-        version: 0.1.1-1679
+        version: 0.1.1-1680
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: d8573987f673c0dd4ce3bf7e35c8e440af70cec434363b35e539ccb4f3e3d900
-        md5: b22d2f508e5b6954ff27ca4ef3538e80
-        size: 17082880
+        sha256: bec7549c65c3c63d35aef23bd9eed1ce98adb5ec7458fad59f642ce1ba39d022
+        md5: 31e2e8a498ff14753fee896647fe8a75
+        size: 17101824
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -243,19 +243,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T11:30:01Z
-          source_ref: bd03be120ad13bbcbc718ef8b5d7625553ea3b48
+          reviewed_at: 2026-12-22T12:37:58Z
+          source_ref: 7a93f04eb7e723bd6b01b77f88c588f3620a0ba1
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1679
+        version: 0.1.1-1680
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 8225adf65bc7c4cb9cc6d28a3222b2bb1e606efc9924f0e8e87527c5eda2ea1d
-        md5: e6a7ba781c23efd56e6f18101e752974
-        size: 17983488
+        sha256: fe5c2f49cf99605596c85212ae105680da7f653e1a107f0ee62d63fd632f6be6
+        md5: 127c8d9b58b1f956b10ad9f741120b11
+        size: 18002944
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -272,11 +272,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T11:30:01Z
-          source_ref: bd03be120ad13bbcbc718ef8b5d7625553ea3b48
+          reviewed_at: 2026-12-22T12:37:58Z
+          source_ref: 7a93f04eb7e723bd6b01b77f88c588f3620a0ba1
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1679
+        version: 0.1.1-1680
         arch:
           - apollolake
           - avoton
@@ -305,9 +305,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: bdfbe7786b8d6fa78244ef61c6bedef97f387a8fdfb2754517605d4d729683b2
-        md5: bd9c053784793b2dc46a1d98f0d9ec13
-        size: 18349056
+        sha256: 826374adcb06e914c37cad194f07123290e7687d14685c8f3b8d865829e0ebbc
+        md5: fcfa6d56cf96026a859c8100ffd921fa
+        size: 18373632
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -324,8 +324,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T11:30:01Z
-          source_ref: bd03be120ad13bbcbc718ef8b5d7625553ea3b48
+          reviewed_at: 2026-12-22T12:37:58Z
+          source_ref: 7a93f04eb7e723bd6b01b77f88c588f3620a0ba1
           source_repo: synopackageland/syno-pkg-land-reclaim
   - recommended: true
     category: network
