@@ -334,7 +334,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: v0.1.0-0197
+      release: v0.1.0-0198
       access: public
     metadata:
       guides:
@@ -612,6 +612,25 @@ packages:
           Accedi con un account amministratore DSM
       changelog:
         releases:
+          0.1.0-0198:
+            en:
+              - "On a phone, each page now shows its own title, buttons and floating button, and a page kept in the background no longer takes over the height or the top bar of the page you are on"
+            zh-TW:
+              - "在手機上，每個頁面現在都顯示自己的標題、按鈕和浮動按鈕，留在背景的頁面不再佔用目前頁面的高度或頂端列"
+            zh-CN:
+              - "在手机上，每个页面现在都显示自己的标题、按钮和悬浮按钮，保留在后台的页面不再占用当前页面的高度或顶部栏"
+            de:
+              - "Auf dem Smartphone zeigt jede Seite jetzt ihren eigenen Titel, ihre eigenen Schaltflächen und ihre eigene schwebende Schaltfläche; eine im Hintergrund gehaltene Seite übernimmt nicht mehr die Höhe oder die obere Leiste der aktuellen Seite"
+            fr:
+              - "Sur téléphone, chaque page affiche désormais son propre titre, ses boutons et son bouton flottant, et une page gardée en arrière-plan ne prend plus la hauteur ni la barre supérieure de la page affichée"
+            ja:
+              - "スマートフォンで、各ページに自分のタイトル、ボタン、フローティングボタンが表示されるようになり、バックグラウンドに残っているページが表示中のページの高さや上部バーを占有しなくなりました"
+            ko:
+              - "휴대폰에서 각 페이지가 자신의 제목, 버튼, 플로팅 버튼을 표시하며, 백그라운드에 남아 있는 페이지가 현재 페이지의 높이나 상단 바를 차지하지 않습니다"
+            es:
+              - "En el teléfono, cada página muestra ahora su propio título, sus botones y su botón flotante, y una página que sigue en segundo plano ya no ocupa la altura ni la barra superior de la página que estás viendo"
+            it:
+              - "Sul telefono ogni pagina mostra ora il proprio titolo, i propri pulsanti e il proprio pulsante flottante, e una pagina tenuta in secondo piano non occupa più l'altezza né la barra superiore della pagina in uso"
           0.1.0-0197:
             en:
               - "App URLs: every row has a selection box (dimmed where an App cannot be picked), rows line up, and opening an App from the DSM menu no longer leaves a blue outline"
@@ -798,14 +817,14 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/06-cloudflare-temporary-0193-en.png
     pins:
       - package: SynoPkgConnect
-        version: 0.1.0-0197
+        version: 0.1.0-0198
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 642daf8d700614ec8eb25b0c33174f060ed6c5aa1bf0bed9810526ed8bbf2cc6
-        md5: 5ded0dd3efa53806f772d34bab4a6909
+        sha256: 029fa7078cd352f6c8d2ce460429682e2245fe8bd2fd8442088c1b553ad2d85d
+        md5: 8ebd1ae6cd11b06726b5ee180e842283
         size: 16865280
         facts:
           built_with: sdk
@@ -823,18 +842,18 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T08:49:21Z
-          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
+          reviewed_at: 2026-12-22T12:41:51Z
+          source_ref: ba0eb0ac6ed1fefec58f59a4c9b42d89cee4831b
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0197
+        version: 0.1.0-0198
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 0f427172ead61990e22abf258a5be38faf36f23fa7d4fc4e9ba740afb396941e
-        md5: 25b9fda2b89c864c50ce81ec3dfbb705
+        sha256: 674a42d00fa6a77f25ad6c9fbcb12c4f71f123a544032b978430209a6943e91b
+        md5: 878180a54454f9889a371b3be02eab38
         size: 17459200
         facts:
           built_with: sdk
@@ -852,11 +871,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T08:49:21Z
-          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
+          reviewed_at: 2026-12-22T12:41:51Z
+          source_ref: ba0eb0ac6ed1fefec58f59a4c9b42d89cee4831b
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0197
+        version: 0.1.0-0198
         arch:
           - apollolake
           - avoton
@@ -885,8 +904,8 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 5f3cbc5d89fc47ff21602b58ecf49af3e3cd6600ded327d33a34ded9085e439f
-        md5: 8bddebbecf5b92c686a7b195c5807cb4
+        sha256: 54703c84095d351bb19e555d085f3bad8bae377739eb31a47889e9afc3c15c54
+        md5: 0eab74894587b1f81dd74b274c63b4db
         size: 18257920
         facts:
           built_with: sdk
@@ -904,8 +923,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-14T08:49:21Z
-          source_ref: 192d18318f245821a14f1a2fc57941ba5addc480
+          reviewed_at: 2026-12-22T12:41:51Z
+          source_ref: ba0eb0ac6ed1fefec58f59a4c9b42d89cee4831b
           source_repo: synopackageland/syno-pkg-land-connect
   - category: network
     order: 21
