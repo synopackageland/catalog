@@ -8,7 +8,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-reclaim
-      release: v0.1.1-1680
+      release: v0.1.1-1681
       access: public
     metadata:
       guides:
@@ -49,6 +49,61 @@ packages:
         it: "Pulizia dello spazio per NAS Synology con volumi Btrfs ed ext4. Analizza un volume o le cartelle scelte per vedere cosa occupa davvero spazio: cartelle condivise, dati dei pacchetti, cestini, snapshot e partizione di sistema. Reclaim mostra quanto libererebbe davvero un'eliminazione, compreso lo spazio ancora trattenuto da snapshot o copie condivise, e segue l'andamento dell'utilizzo. Sui volumi Btrfs, la pagina Duplicati trova cartelle identiche e file grandi duplicati, conserva una copia di ciascuno, spiega quale resta e mostra quanto spazio libera rimuovere il resto. La pulizia segue un piano verificato, controllato di nuovo subito prima dell'esecuzione, e sposta gli elementi nel Cestino della cartella condivisa così da poterli ripristinare. È richiesto l’accesso come amministratore DSM; approva le attività di sistema prima di usare le funzioni che ne dipendono"
       changelog:
         releases:
+          0.1.1-1681:
+            de:
+              - "Texte in traditionellem und vereinfachtem Chinesisch sprechen Sie jetzt wie DSM mit 您 an"
+              - "Ein Konto, das Reclaim nicht verwenden darf, erfährt den Grund jetzt in seiner DSM-Sprache und erhält „Mit einem anderen Konto anmelden“ und „Zurück zu DSM“"
+              - "Direkt nach der ersten Installation bittet Reclaim sofort um die Freigabe der Systemaufgaben, und das Freigabeformular behält Ihre Eingabe"
+              - "Statusabzeichen bleiben zentriert und kürzen langen Text, der beim Darüberfahren vollständig erscheint; auf dem Smartphone haben alle Schaltflächen dieselbe Höhe und Form, und lange Listen reagieren schneller"
+              - "Im Leerlauf weckt der Dienst für Systemaufgaben das NAS seltener"
+            en:
+              - "Traditional and Simplified Chinese texts now address you with 您, as DSM does"
+              - "An account that may not use Reclaim now sees why in its DSM language, with Sign in with another account and Back to DSM"
+              - "Right after a first install, Reclaim asks for system task approval at once, and the approval form keeps what you typed"
+              - "Status badges stay centred and cut long text, which shows in full on hover; on a phone, all buttons share one height and shape, and long lists respond faster"
+              - "While idle, the system task service wakes the NAS less often"
+            es:
+              - "Los textos en chino tradicional y simplificado ahora le tratan de 您, como DSM"
+              - "Una cuenta que no puede usar Reclaim ve ahora el motivo en su idioma de DSM, con Iniciar sesión con otra cuenta y Volver a DSM"
+              - "Justo después de la primera instalación, Reclaim pide al momento la aprobación de las tareas del sistema, y el formulario de aprobación conserva lo que ha escrito"
+              - "Las insignias de estado quedan centradas y recortan el texto largo, que se muestra completo al pasar el puntero; en el teléfono, todos los botones tienen la misma altura y forma, y las listas largas responden más rápido"
+              - "En reposo, el servicio de tareas del sistema despierta el NAS con menos frecuencia"
+            fr:
+              - "Les textes en chinois traditionnel et simplifié vous vouvoient désormais avec 您, comme DSM"
+              - "Un compte qui ne peut pas utiliser Reclaim voit désormais pourquoi dans sa langue DSM, avec Se connecter avec un autre compte et Retour à DSM"
+              - "Juste après une première installation, Reclaim demande aussitôt l’approbation des tâches système, et le formulaire d’approbation garde ce que vous avez saisi"
+              - "Les badges d’état restent centrés et coupent un texte long, affiché en entier au survol ; sur téléphone, tous les boutons ont la même hauteur et la même forme, et les longues listes réagissent plus vite"
+              - "Au repos, le service des tâches système réveille le NAS moins souvent"
+            it:
+              - "I testi in cinese tradizionale e semplificato ora si rivolgono a lei con 您, come DSM"
+              - "Un account che non può usare Reclaim ora vede il motivo nella sua lingua DSM, con Accedi con un altro account e Torna a DSM"
+              - "Subito dopo la prima installazione, Reclaim chiede subito l’approvazione delle attività di sistema, e il modulo di approvazione conserva quanto digitato"
+              - "I badge di stato restano centrati e tagliano il testo lungo, mostrato per intero al passaggio del puntatore; sul telefono tutti i pulsanti hanno la stessa altezza e forma, e gli elenchi lunghi rispondono più rapidamente"
+              - "A riposo, il servizio delle attività di sistema risveglia il NAS meno spesso"
+            ja:
+              - "繁体字中国語と簡体字中国語のテキストで、DSM と同じく「您」を使うようになりました"
+              - "Reclaim を使用できないアカウントには、その理由が DSM の表示言語で示され、「別のアカウントでサインイン」と「DSM に戻る」が表示されるようになりました"
+              - "初回インストール直後でも、Reclaim はシステムタスクの承認をすぐに求め、承認フォームは入力した内容を保持します"
+              - "ステータスバッジは中央に揃い、長いテキストは省略されてポインターを重ねると全文が表示されます。スマートフォンではすべてのボタンが同じ高さと形になり、長いリストの反応も速くなりました"
+              - "アイドル時にシステムタスクサービスが NAS を起こす回数が減りました"
+            ko:
+              - "중국어 번체와 간체 텍스트가 DSM처럼 您으로 사용자를 부릅니다"
+              - "Reclaim을 사용할 수 없는 계정은 이제 DSM 표시 언어로 그 이유를 보고, 다른 계정으로 로그인 및 DSM으로 돌아가기를 사용할 수 있습니다"
+              - "처음 설치한 직후에도 Reclaim이 시스템 작업 승인을 바로 요청하며, 승인 양식은 입력한 내용을 유지합니다"
+              - "상태 배지가 가운데에 정렬되고 긴 텍스트는 잘려서 포인터를 올리면 전체가 표시됩니다. 휴대폰에서는 모든 버튼의 높이와 모양이 같아지고 긴 목록이 더 빠르게 반응합니다"
+              - "유휴 상태에서 시스템 작업 서비스가 NAS를 덜 자주 깨웁니다"
+            zh-CN:
+              - "繁体中文与简体中文文字现在像 DSM 一样以“您”称呼您"
+              - "无权使用 Reclaim 的账号现在会以其 DSM 显示语言看到原因，并可选择“用其他账号登录”或“返回 DSM”"
+              - "首次安装后，Reclaim 会立即请求批准系统任务，批准表单也会保留您输入的内容"
+              - "状态标签保持居中，过长的文字会截断，指针悬停时显示全文；在手机上，所有按钮的高度和形状一致，长列表的响应也更快"
+              - "空闲时，系统任务服务唤醒 NAS 的次数更少"
+            zh-TW:
+              - "繁體中文與簡體中文文字現在像 DSM 一樣以「您」稱呼您"
+              - "無權使用 Reclaim 的帳號現在會以其 DSM 顯示語言看到原因，並可選擇「用其他帳號登入」或「回到 DSM」"
+              - "首次安裝後，Reclaim 會立即請求核准系統工作，核准表單也會保留您輸入的內容"
+              - "狀態標籤保持置中，過長的文字會截斷，指標停留時顯示全文；在手機上，所有按鈕的高度與形狀一致，長清單的回應也更快"
+              - "閒置時，系統工作服務喚醒 NAS 的次數更少"
           0.1.1-1680:
             de:
               - "Auf dem Smartphone zeigt jede Seite jetzt ihren eigenen Titel, ihre eigenen Schaltflächen und ihre eigene schwebende Schaltfläche; eine im Hintergrund gehaltene oder von einer Detailseite verdeckte Seite übernimmt nicht mehr die Höhe, die obere Leiste oder die Schaltflächen der aktuellen Seite"
@@ -182,25 +237,6 @@ packages:
             - "En el teléfono, el fondo de la página, las tarjetas y los paneles anidados ahora se ven igual que en el escritorio"
             it:
             - "Sul telefono, lo sfondo della pagina, le schede e i pannelli annidati ora hanno lo stesso aspetto del desktop"
-          0.1.1-1673:
-            en:
-            - "Fits phone screens better: tabs scroll instead of getting cut off, chart amounts are never cut, lists line up, the duplicates summary keeps its width with its button below, and the status button sits in the top bar"
-            zh-TW:
-            - "手機畫面更合身：分頁改為橫向捲動、不再被切掉，圖例數值不再被截斷，清單各列對齊，重複內容摘要維持寬度、按鈕移到下一行，狀態按鈕移到頂端列"
-            zh-CN:
-            - "手机画面更合身：标签页改为横向滚动、不再被切掉，图例数值不再被截断，列表各行对齐，重复内容摘要保持宽度、按钮移到下一行，状态按钮移到顶端栏"
-            ja:
-            - "スマホ画面に合わせて調整：タブは横スクロールになり切れず、凡例の数値は省略されず、リストの行がそろい、重複の概要は幅を保ってボタンを次の行へ、状態ボタンは上部バーに表示"
-            ko:
-            - "휴대폰 화면에 더 잘 맞춤: 탭은 잘리지 않고 가로로 스크롤되며, 범례 값은 잘리지 않고, 목록 행이 정렬되며, 중복 요약은 너비를 유지하고 버튼은 다음 줄로, 상태 버튼은 상단 바에 표시"
-            de:
-            - "Passt besser auf Smartphones: Tabs scrollen statt abgeschnitten zu werden, Werte in der Legende werden nie gekürzt, Listenzeilen sind bündig, die Duplikat-Übersicht behält ihre Breite mit der Schaltfläche darunter, und die Status-Schaltfläche sitzt in der oberen Leiste"
-            fr:
-            - "Mieux adapté aux téléphones : les onglets défilent au lieu d’être coupés, les valeurs de la légende ne sont plus tronquées, les lignes des listes sont alignées, le résumé des doublons garde sa largeur avec son bouton en dessous, et le bouton d’état se place dans la barre du haut"
-            es:
-            - "Se adapta mejor al teléfono: las pestañas se desplazan en lugar de cortarse, los valores de la leyenda ya no se recortan, las filas de las listas se alinean, el resumen de duplicados mantiene su ancho con el botón debajo y el botón de estado va en la barra superior"
-            it:
-            - "Si adatta meglio al telefono: le schede scorrono invece di essere tagliate, i valori della legenda non vengono più troncati, le righe degli elenchi sono allineate, il riepilogo dei duplicati mantiene la larghezza con il pulsante sotto e il pulsante di stato è nella barra in alto"
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/01-overview-1675-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/02-explore-1675-en.png
@@ -218,15 +254,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/04-phone-duplicates-folders-1675-en.png
     pins:
       - package: SynoReclaim
-        version: 0.1.1-1680
+        version: 0.1.1-1681
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: bec7549c65c3c63d35aef23bd9eed1ce98adb5ec7458fad59f642ce1ba39d022
-        md5: 31e2e8a498ff14753fee896647fe8a75
-        size: 17101824
+        sha256: 634542e6b90fa237dfcb65b05f40ed5c89ed7d911fc67e7e66e69bbe073c2f95
+        md5: 548ebf710935f7e0d4236bcf9eef1362
+        size: 17644544
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -243,19 +279,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T12:37:58Z
-          source_ref: 7a93f04eb7e723bd6b01b77f88c588f3620a0ba1
+          reviewed_at: 2026-12-29T08:16:19Z
+          source_ref: ff597863d646d1d1475a53a8927ddac57cc59edf
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1680
+        version: 0.1.1-1681
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: fe5c2f49cf99605596c85212ae105680da7f653e1a107f0ee62d63fd632f6be6
-        md5: 127c8d9b58b1f956b10ad9f741120b11
-        size: 18002944
+        sha256: 9bc8580cb3e054854bb20cd12af20304355a7331a41a4e1c15cc8fae722e938a
+        md5: e07df971626d72c380b7b43adc1b0533
+        size: 18560000
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -272,11 +308,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T12:37:58Z
-          source_ref: 7a93f04eb7e723bd6b01b77f88c588f3620a0ba1
+          reviewed_at: 2026-12-29T08:16:19Z
+          source_ref: ff597863d646d1d1475a53a8927ddac57cc59edf
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1680
+        version: 0.1.1-1681
         arch:
           - apollolake
           - avoton
@@ -305,9 +341,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 826374adcb06e914c37cad194f07123290e7687d14685c8f3b8d865829e0ebbc
-        md5: fcfa6d56cf96026a859c8100ffd921fa
-        size: 18373632
+        sha256: ad26d51bd1dbea4287c956825eea6bfe50de89f999a04eb67d88afb024ef711d
+        md5: c1bd082cf6d0ff7b7d10b8ff8dfc8441
+        size: 18961408
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -324,8 +360,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T12:37:58Z
-          source_ref: 7a93f04eb7e723bd6b01b77f88c588f3620a0ba1
+          reviewed_at: 2026-12-29T08:16:19Z
+          source_ref: ff597863d646d1d1475a53a8927ddac57cc59edf
           source_repo: synopackageland/syno-pkg-land-reclaim
   - recommended: true
     category: network
