@@ -1242,7 +1242,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-download-hub
-      release: v0.2.2-0118
+      release: v0.2.2-0119
       access: public
     metadata:
       guides:
@@ -1340,6 +1340,61 @@ packages:
           aggiornamenti del motore. Basato su Gopeed; richiede l'accesso a DSM
       changelog:
         releases:
+          0.2.2-0119:
+            en:
+              - "Traditional and Simplified Chinese texts now address you with 您, as DSM does"
+              - "An account that may not use Download Hub now sees at once why, in its DSM language, with Back to DSM and Sign in with another account"
+              - "Right after a first installation, an administrator can approve Download Hub at once, and an approval form that is open keeps what was typed"
+              - "Download Hub no longer wakes an idle NAS several times a second"
+              - "Badges, switches and checkboxes now line up with the text beside them, and a long badge is cut to fit with its full text on hover"
+            zh-TW:
+              - "繁體中文與簡體中文的文字現在與 DSM 一樣以「您」稱呼"
+              - "無權使用 Download Hub 的帳號現在會立即以其 DSM 語言看到原因，並可選擇「回到 DSM」或「用其他帳號登入」"
+              - "首次安裝後，管理員可以立即核准 Download Hub，已開啟的核准表單也會保留已輸入的內容"
+              - "Download Hub 閒置時不再每秒多次喚醒 NAS"
+              - "標籤、開關和核取方塊現在與旁邊的文字對齊，過長的標籤會截斷，滑鼠移過時顯示完整文字"
+            zh-CN:
+              - "繁体中文和简体中文的文字现在与 DSM 一样以“您”称呼"
+              - "无权使用 Download Hub 的账号现在会立即以其 DSM 语言看到原因，并可选择“返回 DSM”或“用其他账号登录”"
+              - "首次安装后，管理员可以立即批准 Download Hub，已打开的批准表单也会保留已输入的内容"
+              - "Download Hub 空闲时不再每秒多次唤醒 NAS"
+              - "标签、开关和复选框现在与旁边的文字对齐，过长的标签会被截断，鼠标悬停时显示完整文字"
+            de:
+              - "Texte in traditionellem und vereinfachtem Chinesisch verwenden jetzt wie DSM die höfliche Anrede 您"
+              - "Ein Konto, das Download Hub nicht verwenden darf, sieht jetzt sofort in seiner DSM-Sprache, warum, mit „Zurück zu DSM“ und „Mit einem anderen Konto anmelden“"
+              - "Direkt nach einer Erstinstallation kann ein Administrator Download Hub sofort genehmigen, und ein geöffnetes Genehmigungsformular behält die Eingaben"
+              - "Download Hub weckt ein ruhendes NAS nicht mehr mehrmals pro Sekunde"
+              - "Badges, Schalter und Kontrollkästchen stehen jetzt auf einer Linie mit dem Text daneben, und ein langes Badge wird gekürzt und zeigt beim Darüberfahren den ganzen Text"
+            fr:
+              - "Les textes en chinois traditionnel et simplifié utilisent désormais la forme de politesse 您, comme DSM"
+              - "Un compte qui n'a pas le droit d'utiliser Download Hub voit désormais tout de suite pourquoi, dans sa langue DSM, avec « Retour à DSM » et « Se connecter avec un autre compte »"
+              - "Juste après une première installation, un administrateur peut approuver Download Hub tout de suite, et un formulaire d'approbation ouvert garde ce qui a été saisi"
+              - "Download Hub ne réveille plus un NAS inactif plusieurs fois par seconde"
+              - "Les badges, interrupteurs et cases à cocher s'alignent désormais sur le texte voisin, et un badge long est raccourci et affiche son texte complet au survol"
+            ja:
+              - "繁体字中国語と簡体字中国語のテキストで、DSM と同じく敬称「您」を使うようになりました"
+              - "Download Hub を使用できないアカウントには、その理由がすぐにその DSM の言語で表示され、「DSM に戻る」と「別のアカウントでサインイン」を選べるようになりました"
+              - "初回インストール直後から管理者が Download Hub をすぐに承認できるようになり、開いている承認フォームは入力内容を保持します"
+              - "Download Hub はアイドル中の NAS を 1 秒に何度も起こさなくなりました"
+              - "バッジ、スイッチ、チェックボックスが隣のテキストと揃うようになり、長いバッジは省略され、ポインターを合わせると全文が表示されます"
+            ko:
+              - "번체 및 간체 중국어 텍스트가 이제 DSM처럼 존칭 您을 사용합니다"
+              - "Download Hub를 사용할 수 없는 계정은 이제 그 이유를 해당 DSM 언어로 바로 확인하고 'DSM으로 돌아가기'와 '다른 계정으로 로그인'을 선택할 수 있습니다"
+              - "처음 설치한 직후에도 관리자가 Download Hub를 바로 승인할 수 있으며, 열려 있는 승인 양식은 입력한 내용을 유지합니다"
+              - "Download Hub가 유휴 상태의 NAS를 1초에 여러 번 깨우지 않습니다"
+              - "배지, 스위치, 체크박스가 옆의 텍스트와 나란히 정렬되며, 긴 배지는 잘려서 표시되고 마우스를 올리면 전체 텍스트가 나타납니다"
+            es:
+              - "Los textos en chino tradicional y simplificado usan ahora la forma de cortesía 您, como DSM"
+              - "Una cuenta que no puede usar Download Hub ve ahora al instante el motivo, en su idioma de DSM, con «Volver a DSM» e «Iniciar sesión con otra cuenta»"
+              - "Justo después de una primera instalación, un administrador puede aprobar Download Hub al instante, y un formulario de aprobación abierto conserva lo escrito"
+              - "Download Hub ya no despierta un NAS inactivo varias veces por segundo"
+              - "Las insignias, los interruptores y las casillas se alinean ahora con el texto de al lado, y una insignia larga se recorta y muestra su texto completo al pasar el puntero"
+            it:
+              - "I testi in cinese tradizionale e semplificato usano ora la forma di cortesia 您, come DSM"
+              - "Un account che non può usare Download Hub vede ora subito il motivo, nella sua lingua DSM, con «Torna a DSM» e «Accedi con un altro account»"
+              - "Subito dopo una prima installazione un amministratore può approvare Download Hub immediatamente, e un modulo di approvazione aperto conserva quanto digitato"
+              - "Download Hub non risveglia più un NAS inattivo più volte al secondo"
+              - "Badge, interruttori e caselle di controllo sono ora allineati al testo accanto, e un badge lungo viene troncato e mostra il testo completo al passaggio del puntatore"
           0.2.2-0118:
             en:
               - "On a phone, each page now shows its own title, buttons and floating button, and a page kept in the background no longer takes over the height or the top bar of the page you are on"
@@ -1482,25 +1537,6 @@ packages:
             - "Vista móvil: el fondo, las tarjetas y los paneles se ven igual que en el ordenador"
             it:
             - "Vista mobile: sfondo, schede e pannelli hanno lo stesso aspetto che sul computer"
-          0.2.2-0111:
-            en:
-            - "Interface polish: hover over shortened text to see all of it"
-            zh-TW:
-            - "介面細節改進：截斷的文字可看到完整內容"
-            zh-CN:
-            - "界面细节改进：截断的文字可查看完整内容"
-            ja:
-            - "画面の細部を改善：省略された文字を全文表示できるように"
-            ko:
-            - "화면 세부 개선: 잘린 텍스트의 전체 내용을 볼 수 있음"
-            de:
-            - "Feinschliff der Oberfläche: gekürzte Texte lassen sich vollständig anzeigen"
-            fr:
-            - "Interface peaufinée : le texte tronqué peut s’afficher en entier"
-            es:
-            - "Mejoras en la interfaz: el texto recortado se puede ver completo"
-            it:
-            - "Interfaccia rifinita: il testo troncato si può leggere per intero"
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgGopeed/01-downloads-0113-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgGopeed/02-new-download-0113-en.png
@@ -1513,15 +1549,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgGopeed/03-phone-settings-0113-en.png
     pins:
       - package: SynoPkgGopeed
-        version: 0.2.2-0118
+        version: 0.2.2-0119
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: c057e778a5dacc9e12f3403c848bf36e7aa17fb4b3c3ecbccde2855c631773a9
-        md5: e4aa50c9d7021a96fcde69e7cd93a8f8
-        size: 68718592
+        sha256: 901f59b3eb765234ee3182b935b5e735cea44b37d3727c61f282ae94bcae61e3
+        md5: efb2e42f26157d7ba49d0e459262df13
+        size: 69955072
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1539,11 +1575,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T13:03:25Z
-          source_ref: b12e20404d68f89685ad5b3d21086ce16a8b9a37
+          reviewed_at: 2026-12-29T10:07:43Z
+          source_ref: e7f5f683f3952bb83681ae6022be0d39faae8597
           source_repo: synopackageland/syno-pkg-land-download-hub
       - package: SynoPkgGopeed
-        version: 0.2.2-0118
+        version: 0.2.2-0119
         arch:
           - apollolake
           - avoton
@@ -1572,9 +1608,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: bc42946155cc9f09d501d56b1cd12fb08b2af540ec5bb87be9c88314767b1ef8
-        md5: 2352f55534414e01a242bb8e6ee874d7
-        size: 72411136
+        sha256: a7c7d3aae26087993bfbfc2c20ace67b8ab897d4600add93bc125b6a8bbdafbe
+        md5: 3a89191d735985f38e7a4992b8d2382c
+        size: 73769984
         facts:
           built_with: sdk
           sdk_backend: go
@@ -1592,8 +1628,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T13:03:25Z
-          source_ref: b12e20404d68f89685ad5b3d21086ce16a8b9a37
+          reviewed_at: 2026-12-29T10:07:43Z
+          source_ref: e7f5f683f3952bb83681ae6022be0d39faae8597
           source_repo: synopackageland/syno-pkg-land-download-hub
   - recommended: true
     category: network
