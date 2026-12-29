@@ -8,7 +8,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-reclaim
-      release: v0.1.1-1681
+      release: v0.1.1-1682
       access: public
     metadata:
       guides:
@@ -49,6 +49,25 @@ packages:
         it: "Pulizia dello spazio per NAS Synology con volumi Btrfs ed ext4. Analizza un volume o le cartelle scelte per vedere cosa occupa davvero spazio: cartelle condivise, dati dei pacchetti, cestini, snapshot e partizione di sistema. Reclaim mostra quanto libererebbe davvero un'eliminazione, compreso lo spazio ancora trattenuto da snapshot o copie condivise, e segue l'andamento dell'utilizzo. Sui volumi Btrfs, la pagina Duplicati trova cartelle identiche e file grandi duplicati, conserva una copia di ciascuno, spiega quale resta e mostra quanto spazio libera rimuovere il resto. La pulizia segue un piano verificato, controllato di nuovo subito prima dell'esecuzione, e sposta gli elementi nel Cestino della cartella condivisa così da poterli ripristinare. È richiesto l’accesso come amministratore DSM; approva le attività di sistema prima di usare le funzioni che ne dipendono"
       changelog:
         releases:
+          0.1.1-1682:
+            en:
+              - "Licence texts of all included Go components now ship with the package"
+            zh-TW:
+              - "套件現在附上所有內含 Go 元件的授權條款全文"
+            zh-CN:
+              - "套件现在附带所有内含 Go 组件的许可证全文"
+            de:
+              - "Die Lizenztexte aller enthaltenen Go-Komponenten liegen dem Paket jetzt bei"
+            fr:
+              - "Les textes de licence de tous les composants Go inclus sont désormais fournis avec le paquet"
+            ja:
+              - "同梱されているすべての Go コンポーネントのライセンス文がパッケージに含まれるようになりました"
+            ko:
+              - "포함된 모든 Go 구성 요소의 라이선스 전문이 이제 패키지와 함께 제공됩니다"
+            es:
+              - "Los textos de licencia de todos los componentes Go incluidos ahora se distribuyen con el paquete"
+            it:
+              - "I testi di licenza di tutti i componenti Go inclusi sono ora forniti con il pacchetto"
           0.1.1-1681:
             de:
               - "Texte in traditionellem und vereinfachtem Chinesisch sprechen Sie jetzt wie DSM mit 您 an"
@@ -218,25 +237,6 @@ packages:
             - "En el teléfono, la barra de herramientas de la página es más compacta: ocupa menos filas y queda pegada al borde superior"
             it:
             - "Sul telefono, la barra degli strumenti della pagina è più compatta: occupa meno righe ed è allineata al bordo superiore"
-          0.1.1-1674:
-            en:
-            - "On a phone, the page background, cards and nested panels now match the desktop look"
-            zh-TW:
-            - "手機版的頁面底色、卡片與巢狀面板現在與桌面版一致"
-            zh-CN:
-            - "手机版的页面底色、卡片与嵌套面板现在与桌面版一致"
-            ja:
-            - "スマホ版のページ背景、カード、入れ子のパネルがデスクトップ版と同じ見た目になりました"
-            ko:
-            - "휴대폰에서 페이지 배경, 카드, 중첩 패널이 데스크톱과 같은 모양으로 표시됨"
-            de:
-            - "Auf dem Smartphone sehen Seitenhintergrund, Karten und verschachtelte Bereiche jetzt wie am Desktop aus"
-            fr:
-            - "Sur téléphone, le fond de page, les cartes et les panneaux imbriqués ont désormais le même aspect que sur ordinateur"
-            es:
-            - "En el teléfono, el fondo de la página, las tarjetas y los paneles anidados ahora se ven igual que en el escritorio"
-            it:
-            - "Sul telefono, lo sfondo della pagina, le schede e i pannelli annidati ora hanno lo stesso aspetto del desktop"
       screenshots:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/01-overview-1675-en.png
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/02-explore-1675-en.png
@@ -254,15 +254,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoReclaim/04-phone-duplicates-folders-1675-en.png
     pins:
       - package: SynoReclaim
-        version: 0.1.1-1681
+        version: 0.1.1-1682
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 634542e6b90fa237dfcb65b05f40ed5c89ed7d911fc67e7e66e69bbe073c2f95
-        md5: 548ebf710935f7e0d4236bcf9eef1362
-        size: 17644544
+        sha256: a6f928b035e579946f07968ceb5987d1acdba48d31c34a0ba71d3238111fd862
+        md5: 196f2059b0121e0736ec078018e8eabd
+        size: 17640960
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -279,19 +279,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-29T08:16:19Z
-          source_ref: ff597863d646d1d1475a53a8927ddac57cc59edf
+          reviewed_at: 2026-12-29T09:56:17Z
+          source_ref: 9271280f9d5017681e5a1be029cc25cb923d26c1
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1681
+        version: 0.1.1-1682
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 9bc8580cb3e054854bb20cd12af20304355a7331a41a4e1c15cc8fae722e938a
-        md5: e07df971626d72c380b7b43adc1b0533
-        size: 18560000
+        sha256: 1ba53be1f1b6784bc8d2cafb3a17b4baed6155a6403ac09e3e85c90899827e54
+        md5: 2f638e427790f8c9da61032dc6ad1ec9
+        size: 18553856
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -308,11 +308,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-29T08:16:19Z
-          source_ref: ff597863d646d1d1475a53a8927ddac57cc59edf
+          reviewed_at: 2026-12-29T09:56:17Z
+          source_ref: 9271280f9d5017681e5a1be029cc25cb923d26c1
           source_repo: synopackageland/syno-pkg-land-reclaim
       - package: SynoReclaim
-        version: 0.1.1-1681
+        version: 0.1.1-1682
         arch:
           - apollolake
           - avoton
@@ -341,9 +341,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: ad26d51bd1dbea4287c956825eea6bfe50de89f999a04eb67d88afb024ef711d
-        md5: c1bd082cf6d0ff7b7d10b8ff8dfc8441
-        size: 18961408
+        sha256: 74d3084cc38103844a28720353d95c0ded159281b8a1e8be2dac261ddc4419f0
+        md5: b69b7ef37218bb3fd580068ade0b6615
+        size: 18957824
         facts:
           built_with: sdk
           sdk_backend: rust
@@ -360,8 +360,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-29T08:16:19Z
-          source_ref: ff597863d646d1d1475a53a8927ddac57cc59edf
+          reviewed_at: 2026-12-29T09:56:17Z
+          source_ref: 9271280f9d5017681e5a1be029cc25cb923d26c1
           source_repo: synopackageland/syno-pkg-land-reclaim
   - recommended: true
     category: network
