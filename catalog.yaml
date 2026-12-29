@@ -370,7 +370,7 @@ packages:
     source:
       kind: github-release
       repo: synopackageland/syno-pkg-land-connect
-      release: v0.1.0-0198
+      release: v0.1.0-0199
       access: public
     metadata:
       guides:
@@ -648,6 +648,43 @@ packages:
           Accedi con un account amministratore DSM
       changelog:
         releases:
+          0.1.0-0199:
+            en:
+              - "Traditional and Simplified Chinese texts now address you with 您, as DSM does"
+              - "A DSM account that is not an administrator now sees at once why Syno Connect Center does not open, in its DSM language, with Back to DSM and Sign in with another account"
+              - "Badges, switches and checkboxes now line up with the text beside them, and a long badge is cut to fit with its full text on hover"
+            zh-TW:
+              - "繁體中文與簡體中文的文字現在與 DSM 一樣以「您」稱呼"
+              - "非管理員的 DSM 帳號現在會立即以其 DSM 語言看到無法開啟 Syno Connect Center 的原因，並可選擇「回到 DSM」或「用其他帳號登入」"
+              - "標籤、開關和核取方塊現在與旁邊的文字對齊，過長的標籤會截斷，滑鼠移過時顯示完整文字"
+            zh-CN:
+              - "繁体中文和简体中文的文字现在与 DSM 一样以“您”称呼"
+              - "非管理员的 DSM 账号现在会立即以其 DSM 语言看到无法打开 Syno Connect Center 的原因，并可选择“返回 DSM”或“用其他账号登录”"
+              - "标签、开关和复选框现在与旁边的文字对齐，过长的标签会被截断，鼠标悬停时显示完整文字"
+            de:
+              - "Texte in traditionellem und vereinfachtem Chinesisch verwenden jetzt wie DSM die höfliche Anrede 您"
+              - "Ein DSM-Konto ohne Administratorrechte sieht jetzt sofort in seiner DSM-Sprache, warum Syno Connect Center nicht geöffnet wird, mit „Zurück zu DSM“ und „Mit einem anderen Konto anmelden“"
+              - "Badges, Schalter und Kontrollkästchen stehen jetzt auf einer Linie mit dem Text daneben, und ein langes Badge wird gekürzt und zeigt beim Darüberfahren den ganzen Text"
+            fr:
+              - "Les textes en chinois traditionnel et simplifié utilisent désormais la forme de politesse 您, comme DSM"
+              - "Un compte DSM qui n'est pas administrateur voit désormais tout de suite, dans sa langue DSM, pourquoi Syno Connect Center ne s'ouvre pas, avec « Retour à DSM » et « Se connecter avec un autre compte »"
+              - "Les badges, interrupteurs et cases à cocher s'alignent désormais sur le texte voisin, et un badge long est raccourci et affiche son texte complet au survol"
+            ja:
+              - "繁体字中国語と簡体字中国語のテキストで、DSM と同じく敬称「您」を使うようになりました"
+              - "管理者ではない DSM アカウントには、Syno Connect Center が開かない理由がすぐにその DSM の言語で表示され、「DSM に戻る」と「別のアカウントでサインイン」を選べるようになりました"
+              - "バッジ、スイッチ、チェックボックスが隣のテキストと揃うようになり、長いバッジは省略され、ポインターを合わせると全文が表示されます"
+            ko:
+              - "번체 및 간체 중국어 텍스트가 이제 DSM처럼 존칭 您을 사용합니다"
+              - "관리자가 아닌 DSM 계정은 이제 Syno Connect Center가 열리지 않는 이유를 해당 DSM 언어로 바로 확인하고 'DSM으로 돌아가기'와 '다른 계정으로 로그인'을 선택할 수 있습니다"
+              - "배지, 스위치, 체크박스가 옆의 텍스트와 나란히 정렬되며, 긴 배지는 잘려서 표시되고 마우스를 올리면 전체 텍스트가 나타납니다"
+            es:
+              - "Los textos en chino tradicional y simplificado usan ahora la forma de cortesía 您, como DSM"
+              - "Una cuenta de DSM que no es de administrador ve ahora al instante, en su idioma de DSM, por qué Syno Connect Center no se abre, con «Volver a DSM» e «Iniciar sesión con otra cuenta»"
+              - "Las insignias, los interruptores y las casillas se alinean ahora con el texto de al lado, y una insignia larga se recorta y muestra su texto completo al pasar el puntero"
+            it:
+              - "I testi in cinese tradizionale e semplificato usano ora la forma di cortesia 您, come DSM"
+              - "Un account DSM che non è amministratore vede ora subito, nella sua lingua DSM, perché Syno Connect Center non si apre, con «Torna a DSM» e «Accedi con un altro account»"
+              - "Badge, interruttori e caselle di controllo sono ora allineati al testo accanto, e un badge lungo viene troncato e mostra il testo completo al passaggio del puntatore"
           0.1.0-0198:
             en:
               - "On a phone, each page now shows its own title, buttons and floating button, and a page kept in the background no longer takes over the height or the top bar of the page you are on"
@@ -853,15 +890,15 @@ packages:
         - https://raw.githubusercontent.com/synopackageland/catalog/main/screenshots/SynoPkgConnect/06-cloudflare-temporary-0193-en.png
     pins:
       - package: SynoPkgConnect
-        version: 0.1.0-0198
+        version: 0.1.0-0199
         arch:
           - armada37xx
           - rtd1296
           - rtd1619
           - rtd1619b
-        sha256: 029fa7078cd352f6c8d2ce460429682e2245fe8bd2fd8442088c1b553ad2d85d
-        md5: 8ebd1ae6cd11b06726b5ee180e842283
-        size: 16865280
+        sha256: 86bf2b50022613f6671a5db52199a7971339430af0dc456ab69383610aab4588
+        md5: 20ea1d87b9ff8c6c9358971ed9aed9cd
+        size: 17838080
         facts:
           built_with: sdk
           sdk_backend: go
@@ -878,19 +915,19 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T12:41:51Z
-          source_ref: ba0eb0ac6ed1fefec58f59a4c9b42d89cee4831b
+          reviewed_at: 2026-12-29T10:06:45Z
+          source_ref: ffa20f1d12fe2e1e7b0fcae1a819a528164967e2
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0198
+        version: 0.1.0-0199
         arch:
           - alpine
           - alpine4k
           - armada38x
           - monaco
-        sha256: 674a42d00fa6a77f25ad6c9fbcb12c4f71f123a544032b978430209a6943e91b
-        md5: 878180a54454f9889a371b3be02eab38
-        size: 17459200
+        sha256: 8a08b4e4c860283f56c7dc1283c78a41cf333ed122f331f56be893fb8ed09ac8
+        md5: 2a30eaaf11b3b884b88a3cfbf99efcba
+        size: 18472960
         facts:
           built_with: sdk
           sdk_backend: go
@@ -907,11 +944,11 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T12:41:51Z
-          source_ref: ba0eb0ac6ed1fefec58f59a4c9b42d89cee4831b
+          reviewed_at: 2026-12-29T10:06:45Z
+          source_ref: ffa20f1d12fe2e1e7b0fcae1a819a528164967e2
           source_repo: synopackageland/syno-pkg-land-connect
       - package: SynoPkgConnect
-        version: 0.1.0-0198
+        version: 0.1.0-0199
         arch:
           - apollolake
           - avoton
@@ -940,9 +977,9 @@ packages:
           - skylaked
           - v1000
           - v1000nk
-        sha256: 54703c84095d351bb19e555d085f3bad8bae377739eb31a47889e9afc3c15c54
-        md5: 0eab74894587b1f81dd74b274c63b4db
-        size: 18257920
+        sha256: cb19cc376097fc8030b49982650808f029591246e64ec0a76ea117647db88869
+        md5: 39e6256a02f16e3b528527486aec462f
+        size: 19312640
         facts:
           built_with: sdk
           sdk_backend: go
@@ -959,8 +996,8 @@ packages:
         review:
           type: reviewed
           reviewer: synopackageland
-          reviewed_at: 2026-12-22T12:41:51Z
-          source_ref: ba0eb0ac6ed1fefec58f59a4c9b42d89cee4831b
+          reviewed_at: 2026-12-29T10:06:45Z
+          source_ref: ffa20f1d12fe2e1e7b0fcae1a819a528164967e2
           source_repo: synopackageland/syno-pkg-land-connect
   - category: network
     order: 21
